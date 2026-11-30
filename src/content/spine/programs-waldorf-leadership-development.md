@@ -67,6 +67,13 @@ The next cycle begins May 8, 2027, with registration opening January 4, 2027.
 
 The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, giving four months to plan before the cycle begins.
 
+- Online sessions: Saturdays, 3:00–4:15 PM ET, starting May 8, 2027
+- In-person residency in Wilton, NH: Sunday, July 4 – Friday, July 9, 2027, with eurythmy by Susan Eggers and social color work with Nikki Shoneman
+- Second residency at Yuba Community School, CA: September 17–19, 2027
+- In-person residency: April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
+
+[ Download the 2027-28 schedule](/files/wlcd-2027-28-program-schedule.pdf)
+
 ## Spring 2027 Residency
 
 - Gathering Waters Charter School in Keene, NH: Friday, April 23 – Monday, April 26, 2027, with Susan Eggers
@@ -97,7 +104,7 @@ For new hires in schools who do not have a Waldorf background, we strongly encou
 
 - **Certificate of Online Participation** from Center for Anthroposophy. Other participants, such as Board Members who are unable to attend in-person residencies, may request this certificate through our program leadership.
 
-**Our next WLD cohort begins virtually May 9, 2026, 3-4:15 ET.**
+**Our next WLD cohort begins virtually May 8, 2027, 3-4:15 ET.**
 
 We do a Keene, NH residency for each cohort at the end of April, a long weekend.
 
@@ -241,7 +248,11 @@ Program Director
 
 #### Program Schedule May 2026 - April 2027
 
-[ Download Full schedule](/files/wlcd-2026-27-program-schedule-rev-2026-10.pdf)
+[ Download Full schedule](/files/wlcd-2026-27-program-schedule-rev-2026-11.pdf)
+
+#### Program Schedule May 2027 - April 2028
+
+[ Download Full schedule](/files/wlcd-2027-28-program-schedule.pdf)
 
 - Tuition
 
