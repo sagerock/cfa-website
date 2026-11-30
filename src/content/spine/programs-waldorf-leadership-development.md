@@ -24,7 +24,7 @@ Click Here for Program Details
 
 September 18, 19, 20, 2026: 8:30 am – 5pm daily
 
-A second residency may be offered in 2027
+Second residency: September 17–19, 2027
 
 **Virtual sessions dates and times:**
 
@@ -70,11 +70,11 @@ The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, givin
 - Online sessions: Saturdays, 3:00–4:15 PM ET, starting May 8, 2027
 - In-person residency in Wilton, NH: Sunday, July 4 – Friday, July 9, 2027, with eurythmy by Susan Eggers and social color work with Nikki Shoneman
 - Second residency at Yuba Community School, CA: September 17–19, 2027
-- In-person residency: April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
+- In-person residency (location to be announced): April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
 
 [ Download the 2027-28 schedule](/files/wlcd-2027-28-program-schedule.pdf)
 
-## Spring 2027 Residency
+## Spring 2027 Residency (2026-27 cohort)
 
 - Gathering Waters Charter School in Keene, NH: Friday, April 23 – Monday, April 26, 2027, with Susan Eggers
 
