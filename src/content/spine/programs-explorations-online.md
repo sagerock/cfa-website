@@ -1,6 +1,6 @@
 ---
-title: "Explorations Online"
-navLabel: "Explorations Online"
+title: "Explorations"
+navLabel: "Explorations"
 section: programs
 slug: explorations-online
 order: 1
@@ -9,21 +9,21 @@ tagline: "Deepen your understanding of the life of spirit through study, self-de
 heroImage: "/images/home-arts-painting.webp"
 facts:
   - label: "Format"
-    value: "Online — live weekend sessions, all recorded"
+    value: "Online — live weekend sessions"
   - label: "Schedule"
     value: "Sat & Sun · 12–2pm ET · twice a month"
   - label: "Commitment"
-    value: "Nine months · start in Spring or Fall"
+    value: "Nine months · choose Spring 2027 or Fall 2027"
   - label: "Tuition"
-    value: "$950 · group & sliding-scale discounts"
+    value: "$950 or 10 payments of $99"
   - label: "Who"
     value: "Parents, educators & seekers — all welcome"
 director: "Deborah Dornemann"
 directorRole: "Program Director"
 directorPhoto: "/images/7f124825e8-deborah-dornemann-portrait-300x300.png"
 directorEmail: "deborah@centerforanthroposophy.org"
-applyUrl: "https://courses.centerforanthroposophy.org/courses/explorations-online-2026-2027-fall-cohort"
-applyLabel: "Join the 2026–27 Fall Cycle"
+applyUrl: "/register/explorations-2027/"
+applyLabel: "Register for Spring or Fall 2027"
 flyerUrl: "/files/79fb848b82-center-for-anthroposophy-explorations-flyer-2025-to-20268.5x"
 testimonials:
   - quote: "The Explorations course is such a blessing for me. I love every concept we learn in class, and it's truly changed the way I take in information and think about these amazing tiny humans — and human life in general, and our role here on this Earth."
@@ -50,7 +50,11 @@ Each class opens with 30 minutes of artistic work — speech and storytelling, e
 
 ### A flexible online format
 
-With its convenient online format and the option to start in spring or fall, this course in anthroposophical foundational studies is open to interested people all around the world. All 30 sessions are recorded and available for later viewing. Classes meet on weekends twice a month — Saturdays and Sundays, 12:00–2:00 p.m. ET (9:00–11:00 a.m. PT).
+With its convenient online format, this course in anthroposophical foundational studies is open to interested people all around the world. Live classes meet on weekends, 12:00–2:00 p.m. Eastern (9:00–11:00 a.m. Pacific). Torin Finser's keynote on March 20, 2027 is live.
+
+### Register for Spring or Fall 2027
+
+Registration is open now for both groups. Choose the Spring 2027 or the Fall 2027 group when you register. Registration for both closes on **Friday, August 27, 2027**.
 
 ### Who should attend
 
@@ -58,22 +62,23 @@ This course is for parents, teachers, administrators, or anyone who wants to lea
 
 ### Earning a certificate
 
-To earn a certificate of completion — and to fulfill the entrance requirements for further Waldorf teacher-education programs — attend at least 80% of the live sessions with your camera on. International students outside North American time zones may earn a Certificate of Participation by watching the recordings; contact the program director to enroll in this option.
+Explorations offers two certificates:
+
+- **Certificate of Completion:** attend at least 80% of the sessions (you may miss up to six classes). It meets the foundation-studies requirement for further Waldorf teacher training and is the prerequisite for the Antioch University Waldorf teacher education program.
+- **Certificate of Participation:** no attendance requirement.
 
 ### Tuition & payment
 
-The tuition for the nine-month course is **$950**.
+The tuition for the nine-month course is **$950**, or 10 monthly payments of $99.
 
-- **Individuals (1–2 students):** $950, minus any financial aid awarded
-- **Schools signing up 3–5 teachers:** 20% off
-- **Schools signing up 6+ teachers:** 50% off
-- **Canadian students:** $950 CAD — email the program director for a discount code
+- **Building Bridges students** and **partner schools or groups sending 8 or more teachers:** ask the program director for a discount code.
+- **Scholarships:** you may request a scholarship from the program director.
 
 You may cancel up to 15 days before the program begins for a full refund. Withdrawals during the session are credited toward your account, minus a $75 cancellation fee. Limited financial aid is available on request — reach out to the program director before registering.
 
 ### Curriculum & reading
 
-All reading is drawn from a single text — *Guided Self-Study* by Torin M. Finser, a compilation from Steiner's basic books (*How to Know Higher Worlds*, *Theosophy*, and *Intuitive Thinking as a Spiritual Path*). Over the year the program moves through nine workshop themes:
+The core text is *Guided Self-Study* by Torin M. Finser, a compilation from Steiner's basic books (*How to Know Higher Worlds*, *Theosophy*, and *Intuitive Thinking as a Spiritual Path*). The reading also includes chapter 3 of Kim John Payne's new book (available on Amazon in February 2027). Over the year the program moves through nine workshop themes:
 
 1. Meditative Practices and Self-Development
 2. Practical Thinking and the Rightful Place of Technology
@@ -97,19 +102,6 @@ All reading is drawn from a single text — *Guided Self-Study* by Torin M. Fins
 </details>
 
 <details class="disclosure">
-<summary>Full session schedule — 2026–27 cycle</summary>
-<p><strong>August 2026 – May 2027</strong>. Each session also includes an artistic block — speech, eurythmy, singing, or pastel drawing — led by a guest artist.</p>
-<ul>
-<li><strong>Aug 22, 29, 30</strong> — Meditative Practices &amp; Self-Development</li>
-<li><strong>Sep 12, 13, 19, 20</strong> — Meeting the Social &amp; Emotional Needs of Children Today</li>
-<li><strong>Oct 3, 4, 17</strong> — Phenomenology: Learning to See with Beginner's Eyes</li>
-<li><strong>Nov 7, 8, 14</strong> — Healing the Hurt</li>
-<li><strong>Dec 5, 6, 12, 13</strong> — Temperaments &amp; Learning Styles</li>
-<li><strong>Jan 9, 10, 23, 24</strong> — Overview of the Waldorf Grades Curriculum</li>
-<li><strong>Feb 6, 7</strong> — Innovation Through Anthroposophical Initiatives</li>
-<li><strong>Feb 20</strong> — Personal &amp; Professional Development</li>
-<li><strong>Mar 6, 13, 14</strong> — Meditative Practices &amp; Self-Development</li>
-<li><strong>Apr 3, 4, 10, 11</strong> — Practical Thinking</li>
-<li><strong>May 15, 16</strong> — Parents &amp; Community in a Waldorf School</li>
-</ul>
+<summary>Full session schedule — Spring and Fall 2027</summary>
+<p><strong>PREVIEW: the 2027–28 session dates from Deborah's schedule go here.</strong> Live sessions are 12:00–2:00 p.m. Eastern. Sessions whose teacher is not yet confirmed are listed as "Guest Teacher". Spring recorded sessions open April 1 and May 1, 2027.</p>
 </details>

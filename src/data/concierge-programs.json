@@ -16,22 +16,23 @@
   "programs": [
     {
       "key": "explorations-online",
-      "name": "Explorations Online",
-      "one_line": "A nine-month online course in the anthroposophical foundations of Waldorf education, with live weekend sessions that are all recorded.",
+      "name": "Explorations",
+      "one_line": "A nine-month online course in the anthroposophical foundations of Waldorf education. Register now for Spring 2027 or Fall 2027.",
       "who_its_for": "Parents, teachers, administrators, and anyone who wants to learn more about Waldorf (Steiner) education and anthroposophy. It meets the foundation-studies requirement for further Waldorf teacher training and can be taken alongside Building Bridges, Waldorf Leadership Development, and the Center's other teacher-training programs.",
       "format": "online",
-      "schedule_text": "2026–27 cycle runs August 2026 – May 2027. Classes meet twice a month on Saturdays and Sundays, 12:00–2:00 p.m. ET (9:00–11:00 a.m. PT). Each class opens with 30 minutes of artistic work. All 30 sessions are recorded.",
+      "schedule_text": "Two groups: Spring 2027 and Fall 2027. Live sessions on weekends, 12:00-2:00 p.m. Eastern. Torin Finser's keynote on March 20, 2027 is live. Spring recorded sessions open April 1 and May 1, 2027.",
       "director": {
         "name": "Deborah Dornemann",
         "email": "deborah@centerforanthroposophy.org"
       },
       "page_url": "https://learn.centerforanthroposophy.org/programs/explorations-online/",
       "register": {
-        "kind": "inquire"
+        "kind": "native",
+        "page": "/register/explorations-2027/"
       },
       "kairos": false,
-      "open": false,
-      "notes_for_jax": "The course page says enrollment is now closed for the 2026–27 fall cycle, which began August 22, 2026. The program page mentions a spring start, but no spring registration is posted, so anyone interested now should write to Deborah. The page states tuition as \"$950\" for the nine-month course, with 20% off for schools signing up 3–5 teachers and 50% off for 6+. A certificate of completion requires attending at least 80% of live sessions with camera on; international students outside North American time zones can ask the director about a Certificate of Participation from recordings. Limited financial aid: contact the director. Cancellation (from the course page, overriding the general policy): cancel up to 15 days before the program begins for a full refund; withdrawals during the session are credited toward the participant's account, minus a $75 cancellation fee."
+      "open": true,
+      "notes_for_jax": "Registration for Spring 2027 and Fall 2027 opened 2026-11-30 and closes Friday 2027-08-27; registrants choose a group. Tuition $950 or 10 x $99. Discount codes (Building Bridges students; partner schools or groups of 8+ teachers) and scholarships come from Deborah. Two certificates: Completion (80% attendance, up to 6 classes missed; foundation-studies requirement; prerequisite for Antioch Waldorf teacher training) and Participation (no attendance requirement). Reading: Torin Finser, Guided Self-Study, plus chapter 3 of Kim John Payne's book (Amazon, Feb 2027)."
     },
     {
       "key": "building-bridges",
