@@ -24,7 +24,7 @@ Click Here for Program Details
 
 September 18, 19, 20, 2026: 8:30 am – 5pm daily
 
-Second residency: September 17–19, 2027
+A second Yuba residency is scheduled for September 17–19, 2027 (see the 2027-28 cohort below)
 
 **Virtual sessions dates and times:**
 
@@ -69,18 +69,16 @@ The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, givin
 
 - Online sessions: Saturdays, 3:00–4:15 PM ET, starting May 8, 2027
 - In-person residency in Wilton, NH: Sunday, July 4 – Friday, July 9, 2027, with eurythmy by Susan Eggers and social color work with Nikki Shoneman
-- Second residency at Yuba Community School, CA: September 17–19, 2027
+- Second residency at Yuba (Grass Valley, CA): September 17–19, 2027
 - In-person residency (location to be announced): April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
+
+(Additional residency locations possible with a cohort of 15+)
 
 [ Download the 2027-28 schedule](/files/wlcd-2027-28-program-schedule.pdf)
 
 ## Spring 2027 Residency (2026-27 cohort)
 
 - Gathering Waters Charter School in Keene, NH: Friday, April 23 – Monday, April 26, 2027, with Susan Eggers
-
-(Additional residency locations possible with a cohort of 15+)
-
-**Please select your preferred location at registration.**
 
 ### What you'll experience
 
@@ -106,7 +104,7 @@ For new hires in schools who do not have a Waldorf background, we strongly encou
 
 **Our next WLD cohort begins virtually May 8, 2027, 3-4:15 ET.**
 
-We do a Keene, NH residency for each cohort at the end of April, a long weekend.
+Residencies have traditionally been held in Keene, NH, at the end of April; the 2027-28 cohort's residencies are listed above.
 
 However, in the past two years we have started doing residencies at other sites as well: New Zealand, Mountain Phoenix in Wheat Ridge, CO, and in March 27-30, 2026 at the Ocean School in Los Angeles.
 
