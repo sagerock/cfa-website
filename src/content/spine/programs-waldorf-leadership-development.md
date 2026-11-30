@@ -44,24 +44,6 @@ Online portion only, $1,250
 
 Graduates of the entire program receive a WLCD certificate from CfA, a full member of AWSNA Institute.
 
-ColorWorks *with Charles Andrade*
-
-Saturday, January 10, Saturday, January 17, Sunday, January 24, and Saturday, January 31, all 3:00-6:00 PM EST
-
-Fee: $450
-
-In this introductory drawing/painting course, students will work with the basic concepts of visual thinking that are at the foundation of any two-dimensional art form. Graphic design principles such as polarity, metamorphosis and unity will be studied in various mediums and techniques. Color, value, and form will lead students into the dynamic relationship between intellect and intuition as the two together generate images of personal resonance and conscious visual display.
-
-We begin Saturday, January 10, at 3:00-6:00 PM EST, with a welcome and an introduction of Charles Andrade, who will give you your first *Foundation in* *Light, Darkness, and Color c*ourse. This course has four classes
-
-Classes will be recorded and available for 14 days.
-
-**Charles Andrade**
-
-![Charles Andrade](/images/834877bce6-charles-andrade.jpg)
-
-Charles paints in the colorist style that he evolved from his initial training in England at Tobias School of Art & Therapy. His paintings can be found in private collections in North America, Europe, and New Zealand. Charles owns and operates Lazure Custom Wall Designs, a mural and decorative painting business specializing in Lazure, a unique European glazing finish that creates healing inner environments. Charles teaches fine art classes and offers Lazure and painting workshops worldwide.
-
 [ASK KAREN ABOUT JOINING](mailto:karen@centerforanthroposophy.org?subject=Waldorf%20Leadership%20Development)
 
 [VIEW / DOWLOAD DETAILED FLIER](/files/7b93fbeb61-wlcd-2026-27-yuba-river.pdf)
