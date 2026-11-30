@@ -6,18 +6,20 @@ slug: explorations-online
 order: 1
 category: "Introductory Program"
 tagline: "Deepen your understanding of the life of spirit through study, self-development, and the practice of the arts."
-heroImage: "/images/home-arts-painting.webp"
+heroImage: "/images/home-arts-painting.webp"  # PREVIEW: replace with a painting or drawing from Caitlin's options
 facts:
   - label: "Format"
-    value: "Online — live weekend sessions"
-  - label: "Schedule"
-    value: "Sat & Sun · 12–2pm ET · twice a month"
-  - label: "Commitment"
-    value: "Nine months · choose Spring 2027 or Fall 2027"
+    value: "Online — live and recorded sessions"
+  - label: "Live sessions"
+    value: "30 live sessions, 2 hours each · 12–2pm ET"
+  - label: "Cohorts"
+    value: "Spring (starts March) or Fall (starts August) · every cohort ends in May"
   - label: "Tuition"
-    value: "$950 or 10 payments of $99"
+    value: "$975 or 10 monthly payments of $115"
+  - label: "Schedule"
+    value: "Download the schedule (PDF) — PREVIEW: link to Caitlin's PDF goes here"
   - label: "Who"
-    value: "Parents, educators & seekers — all welcome"
+    value: "Beginners and seekers — anyone with genuine curiosity"
 director: "Deborah Dornemann"
 directorRole: "Program Director"
 directorPhoto: "/images/7f124825e8-deborah-dornemann-portrait-300x300.png"
@@ -34,9 +36,29 @@ testimonials:
     who: "Explorations participant"
 ---
 
+> **PREVIEW** — top image: placeholder until Caitlin sends painting or drawing options from the photo folder.
+
 ## Step into a transformative journey
 
-Ready to deepen your connection to the spiritual, artistic, and human dimensions of Waldorf education and anthroposophy? Explorations is a convenient online experience designed for parents, educators, and seekers alike.
+Study anthroposophy, practice the arts, and grow alongside seekers from around the world. Explorations is an online program that combines live sessions with recorded ones, designed for parents, educators, and seekers alike.
+
+## Key dates
+
+<div class="callout">
+
+**Spring cohort** — opens **Saturday, March 20, 2027**, 12:00–2:00 p.m. Eastern, with a live keynote from Torin Finser. Recorded sessions open **April 1** and **May 1, 2027**.
+
+**Fall cohort** — opens **Saturday, August 28, 2027** with a live keynote. Recorded sessions open **September 1, 2027**. Live sessions run **September 18, 2027 to May 13, 2028**, 12:00–2:00 p.m. Eastern.
+
+**Registration closes Friday, August 27, 2027** for both cohorts.
+
+**PREVIEW: the full list of live session dates goes here**, with the session names and teachers (TBA where a guest teacher is not yet named). [Download the full schedule (PDF)](#) — PREVIEW: link to Caitlin's PDF.
+
+</div>
+
+### Spring cohort keynote: Torin Finser
+
+The spring cohort opens on March 20, 2027 with a live keynote from Torin Finser on faith, love and hope. The fall cohort opens with a keynote from a different speaker (PREVIEW: name to come).
 
 ### What is anthroposophy?
 
@@ -44,66 +66,41 @@ Anthroposophy offers a living understanding of — and relationship to — the s
 
 ### What you'll experience
 
-Over the course of this dynamic program you'll explore meditative practices, child development, artistic renewal, and personal and community-oriented growth — through live weekend sessions led by master teachers. From speech and singing to eurythmy and pastel drawing, this is more than a course; it's a gateway to personal growth and community. Whether you're brand new or deepening a long-standing path, your next step begins here.
+Over the course of this dynamic program you'll explore meditative practices, child development, artistic renewal, and personal and community-oriented growth, through live and recorded sessions led by master teachers. From speech and singing to eurythmy and pastel drawing, this is more than a course; it's a gateway to personal growth and community. Whether you're brand new or deepening a long-standing path, your next step begins here.
 
 Each class opens with 30 minutes of artistic work — speech and storytelling, eurythmy, music, or pastel drawing — followed by contemplative study on current themes, using anthroposophy as a method of inquiry.
 
 ### A flexible online format
 
-With its convenient online format, this course in anthroposophical foundational studies is open to interested people all around the world. Live classes meet on weekends, 12:00–2:00 p.m. Eastern (9:00–11:00 a.m. Pacific). Torin Finser's keynote on March 20, 2027 is live.
+This course in anthroposophical foundational studies is open to interested people all around the world. It combines live sessions on set weekend dates, 12:00–2:00 p.m. Eastern (9:00–11:00 a.m. Pacific), with recorded sessions you can watch on your own time. Please check the dates above before you register.
 
-### Register for Spring or Fall 2027
+### Your commitment
 
-Registration is open now for both groups. Choose the Spring 2027 or the Fall 2027 group when you register. Registration for both closes on **Friday, August 27, 2027**.
+Explorations has **30 live sessions of two hours each**, plus recorded sessions (PREVIEW: number of recorded sessions to be confirmed with Deborah). The spring cohort completes them between March and May, and the fall cohort between August and May. Every cohort ends in May.
+
+### Register for Spring or Fall
+
+Registration is open now for both cohorts. Choose the spring or the fall cohort when you register. Registration for both closes on **Friday, August 27, 2027**. If you join the spring cohort after it has begun, you catch up through the recordings.
 
 ### Who should attend
 
-This course is for parents, teachers, administrators, or anyone who wants to learn more about Waldorf (Steiner) education and its anthroposophical foundations. Explorations meets the requirement for further teacher training, and may be taken alongside Building Bridges, Waldorf Leadership Development, and the other teacher-training programs at the Center.
+Explorations is designed for beginners and those early in their journey. We welcome anyone with genuine curiosity and a desire to grow: parents, teachers, administrators, or anyone who wants to learn more about Waldorf (Steiner) education and its anthroposophical foundations. Explorations meets the requirement for further teacher training, and may be taken alongside Building Bridges, Waldorf Leadership Development, and the other teacher-training programs at the Center.
 
 ### Earning a certificate
 
-Explorations offers two certificates:
-
-- **Certificate of Completion:** attend at least 80% of the sessions (you may miss up to six classes). It meets the foundation-studies requirement for further Waldorf teacher training and is the prerequisite for the Antioch University Waldorf teacher education program.
-- **Certificate of Participation:** no attendance requirement.
+- **Certificate of Completion:** attend at least 80% of the live sessions, so you may miss up to 6 of the 30. It meets the foundation-studies requirement for further Waldorf teacher training and is the prerequisite for the Antioch University Waldorf teacher education program.
+- **Certificate of Participation:** for watching the recordings without the live attendance. The recorded sessions are a bonus; they do not count toward completion.
 
 ### Tuition & payment
 
-The tuition for the nine-month course is **$950**, or 10 monthly payments of $99.
+Tuition is **$975** paid in full, or **10 monthly payments of $115**.
 
-- **Building Bridges students** and **partner schools or groups sending 8 or more teachers:** ask the program director for a discount code.
-- **Scholarships:** you may request a scholarship from the program director.
+Credit card payments carry a 3% surcharge on top of tuition. Paying by Zelle or ACH avoids it.
 
-You may cancel up to 15 days before the program begins for a full refund. Withdrawals during the session are credited toward your account, minus a $75 cancellation fee. Limited financial aid is available on request — reach out to the program director before registering.
+- **Financial aid:** to ask for help, use the financial aid request on the registration page. Deborah and Milan review it and send you an invoice and payment schedule with their decision.
 
-### Curriculum & reading
+You may cancel up to 15 days before the program begins for a full refund. Withdrawals during the session are credited toward your account, minus a $75 cancellation fee.
 
-The core text is *Guided Self-Study* by Torin M. Finser, a compilation from Steiner's basic books (*How to Know Higher Worlds*, *Theosophy*, and *Intuitive Thinking as a Spiritual Path*). The reading also includes chapter 3 of Kim John Payne's new book (available on Amazon in February 2027). Over the year the program moves through nine workshop themes:
+### Curriculum
 
-1. Meditative Practices and Self-Development
-2. Practical Thinking and the Rightful Place of Technology
-3. Parents and Community in a Waldorf School
-4. Meeting the Social and Emotional Needs of Children Today
-5. Phenomenology: Learning to See with Beginner's Eyes
-6. Healing the Hurt
-7. Temperaments and Learning Styles
-8. Overview of the Waldorf Grades Curriculum
-9. Innovation Through Anthroposophical Initiatives
-
-<details class="disclosure">
-<summary>Materials for the pastels class</summary>
-<ul>
-<li>A pack of chalk pastels (not oil) — a rainbow of colors preferred</li>
-<li>Pastel or watercolor paper, 9"×12" or larger — three sheets</li>
-<li>Colored pencils or Lyra pencils, in whatever colors you have</li>
-<li>A blank, unlined journal to write and sketch in</li>
-<li>Masking tape</li>
-</ul>
-</details>
-
-<details class="disclosure">
-<summary>Schedule — Spring 2027 and Fall 2027 groups</summary>
-<p><strong>Spring 2027 group:</strong> Torin Finser's keynote, live on Saturday, March 20, 2027, 12:00–2:00 p.m. Eastern. Recorded sessions open April 1 (Meditative Practices; Art) and May 1 (Sleeping and Breathing). The spring group then joins the live classes in September.</p>
-<p><strong>Fall 2027 group:</strong> keynote live on August 28, 2027. Recorded sessions open September 1. Live classes run September 18, 2027 to May 13, 2028, 12:00–2:00 p.m. Eastern.</p>
-<p><strong>PREVIEW: the full list of 2027–28 session dates from Deborah's schedule goes here.</strong> Sessions whose teacher is not yet confirmed are listed as "Guest Teacher".</p>
-</details>
+The core text is *Guided Self-Study* by Torin M. Finser, a compilation from Steiner's basic books (*How to Know Higher Worlds*, *Theosophy*, and *Intuitive Thinking as a Spiritual Path*). Themes include meditative practices and self-development, and practical thinking. The session-by-session schedule is in the Key dates section above; the reading and materials lists come with your welcome letter.

@@ -1,26 +1,40 @@
 ---
 // PREVIEW (item #5190, Caitlin 2026-11-30): Explorations Spring/Fall 2027 registration.
-// The native checkout (program_offers rows for $950 and 10 x $99, a Spring/Fall choice)
+// The native checkout (program_offers rows for $975 and 10 x $115, a Spring/Fall choice; Caitlin item 7, 11/30)
 // is still to be built; this page holds the copy for review. noindex like the rest of the site.
 import Base from '../../layouts/Base.astro';
 ---
 
 <Base title="Register: Explorations 2027 | Center for Anthroposophy" portalLabel={null} minimal>
   <div class="wrap reg">
-    <p class="eyebrow">Online course · Spring 2027 or Fall 2027</p>
+    <p class="eyebrow">Online course · Spring or Fall cohort</p>
     <h1>Explorations</h1>
-    <p class="lede">A nine-month online course in the anthroposophical foundations of Waldorf education, with Program Director Deborah Dornemann.</p>
+    <p class="lede">An online course in the anthroposophical foundations of Waldorf education, with live and recorded sessions, led by Program Director Deborah Dornemann.</p>
+    <p class="langs"><strong>Register in English</strong> (this page) · <a href="/register/filosofia-de-la-libertad-2027/">Inscripción en español (Spanish program)</a></p>
     <ul class="facts">
-      <li><strong>Choose your group:</strong> Spring 2027 or Fall 2027</li>
-      <li><strong>Registration:</strong> open now, closes Friday, August 27, 2027</li>
-      <li><strong>Live sessions:</strong> weekends, 12:00–2:00 p.m. Eastern; Torin Finser's keynote on March 20, 2027 is live</li>
-      <li><strong>Tuition:</strong> $950, or 10 monthly payments of $99</li>
-      <li><strong>Discounts:</strong> codes for Building Bridges students and for partner schools or groups sending 8 or more teachers, from the program director</li>
-      <li><strong>Scholarships:</strong> available on request from the program director</li>
-      <li><strong>Certificates:</strong> Certificate of Completion (80% attendance, up to six classes missed; meets the foundation-studies requirement and is the prerequisite for Antioch Waldorf teacher training) or Certificate of Participation (no attendance requirement)</li>
+      <li><strong>Choose your cohort:</strong> Spring (opens March 20, 2027 with a live keynote from Torin Finser) or Fall (opens August 28, 2027)</li>
+      <li><strong>Registration:</strong> open now, closes Friday, August 27, 2027 for both cohorts. Spring registrants who join after the start catch up through the recordings.</li>
+      <li><strong>Live sessions:</strong> 30 sessions of two hours, 12:00–2:00 p.m. Eastern, on set weekend dates. Every cohort ends in May. <a href="/programs/explorations-online/#key-dates">See the dates</a> before you register.</li>
+      <li><strong>Tuition:</strong> $975 paid in full, or 10 monthly payments of $115. Credit card payments carry a 3% surcharge; Zelle or ACH avoids it.</li>
+      <li><strong>Certificates:</strong> Certificate of Completion for attending 80% of the live sessions (miss up to 6 of 30); meets the foundation-studies requirement and is the prerequisite for Antioch Waldorf teacher training. Watching recordings alone earns a Certificate of Participation.</li>
     </ul>
-    <div class="todo">PREVIEW: the registration form (Spring or Fall, pay in full or 10 payments) goes here once it is built.</div>
-    <p><a href="/programs/explorations-online/">Full course description, reading and schedule →</a></p>
+
+    <div class="todo">
+      <p><strong>PREVIEW: registration form.</strong> The payment step (Spring or Fall; pay in full or 10 payments) is still being built. Besides name, email and address, the form will ask:</p>
+      <ol>
+        <li>What inspired you to register? <em>(open answer)</em></li>
+        <li>☐ I have completed a Foundation Studies program.</li>
+        <li>How do you see this program connecting with other Center for Anthroposophy programs you are taking or considering? <em>(open answer, optional)</em></li>
+      </ol>
+    </div>
+
+    <div class="aid">
+      <h2>Need financial aid?</h2>
+      <p>Before you pay, you can ask for financial aid instead. Tell us a little about your situation and the cohort you want. Deborah Dornemann and Milan review each request and reply with their decision, along with an invoice and payment schedule. There is no discount code to enter.</p>
+      <p class="todo-inline">PREVIEW: "Request financial aid" button → short request form sent to Deborah and Milan.</p>
+    </div>
+
+    <p><a href="/programs/explorations-online/">Full course description and schedule →</a></p>
     <p class="contact">Questions? <a href="mailto:deborah@centerforanthroposophy.org">deborah@centerforanthroposophy.org</a></p>
   </div>
 </Base>
@@ -31,5 +45,8 @@ import Base from '../../layouts/Base.astro';
   .lede { font-size: 19px; color: var(--soft); }
   .facts { line-height: 1.6; }
   .todo { margin: 28px 0; padding: 18px; border: 2px dashed var(--gold); border-radius: 6px; font-family: var(--sans); }
+  .aid { margin: 28px 0; padding: 18px; background: var(--paper, #f6f2ea); border-radius: 6px; }
+  .todo-inline { font-family: var(--sans); font-size: 14px; color: var(--gold); }
+  .langs { font-family: var(--sans); }
   .contact { color: var(--soft); font-size: 14px; }
 </style>

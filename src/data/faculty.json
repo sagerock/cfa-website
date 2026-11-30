@@ -483,7 +483,6 @@
    "programs": [
     "antioch-university-waldorf-teacher-education",
     "building-bridges",
-    "explorations-online",
     "waldorf-leadership-development"
    ],
    "photo": "/images/66459ea08b-carla-photo-200x200-1.jpg",
@@ -598,7 +597,7 @@
    "active": true
   },
   {
-   "name": "Debra Spitulnik, M.Ed.",
+   "name": "Debbie Spitulnik, M.Ed.",
    "slug": "debra-spitulnik,-m.ed.",
    "programs": [
     "building-bridges",
@@ -798,7 +797,9 @@
   {
    "name": "Douglas Gerwin, Ph.D.",
    "slug": "douglas-gerwin,-ph.d.",
-   "programs": [],
+   "programs": [
+    "explorations-online"
+   ],
    "photo": "/images/19722bb846-254.jpg",
    "bio": "Executive Director of the Center for Anthroposophy (CfA) Himself a Waldorf graduate, Douglas Gerwin, Ph.D., is Executive Director of the Center for Anthroposophy (CfA). He has taught history, literature, German, music, and life science at the university and Waldorf high school levels for over 40 years and helped prepare high school educators to teach these subjects for over a quarter-century. He is also an adjunct faculty member of the Waldorf Teacher Education Program at Antioch University New England. In 1996, he founded CfA\u2019s Waldorf High School Teacher Education Program (WHiSTEP), a graduate-level training specifically for high school teachers, which he chaired for 27 years. During that time, he also served as advisor or mentor to well over three-quarters of the Waldorf high schools in North America and helped train Waldorf teachers on four continents. Editor of ten books and author of numerous articles on Waldorf education and anthroposophy, Dr. Gerwin is also Executive Director of the Research Institute for Waldorf Education (RIWE). A founding mem",
    "active": false
