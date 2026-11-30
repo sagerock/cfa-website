@@ -24,8 +24,6 @@ Click Here for Program Details
 
 September 18, 19, 20, 2026: 8:30 am – 5pm daily
 
-A second Yuba residency is scheduled for September 17–19, 2027 (see the 2027-28 cohort below)
-
 **Virtual sessions dates and times:**
 
 Starts May 9, 2026: 12- 1:15 pm Pacific Time
@@ -73,6 +71,8 @@ The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, givin
 - In-person residency (location to be announced): April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
 
 (Additional residency locations possible with a cohort of 15+)
+
+**Please select your preferred location at registration.**
 
 [ Download the 2027-28 schedule](/files/wlcd-2027-28-program-schedule.pdf)
 
