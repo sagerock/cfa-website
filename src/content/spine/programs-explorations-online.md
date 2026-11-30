@@ -102,6 +102,8 @@ The core text is *Guided Self-Study* by Torin M. Finser, a compilation from Stei
 </details>
 
 <details class="disclosure">
-<summary>Full session schedule — Spring and Fall 2027</summary>
-<p><strong>PREVIEW: the 2027–28 session dates from Deborah's schedule go here.</strong> Live sessions are 12:00–2:00 p.m. Eastern. Sessions whose teacher is not yet confirmed are listed as "Guest Teacher". Spring recorded sessions open April 1 and May 1, 2027.</p>
+<summary>Schedule — Spring 2027 and Fall 2027 groups</summary>
+<p><strong>Spring 2027 group:</strong> Torin Finser's keynote, live on Saturday, March 20, 2027, 12:00–2:00 p.m. Eastern. Recorded sessions open April 1 (Meditative Practices; Art) and May 1 (Sleeping and Breathing). The spring group then joins the live classes in September.</p>
+<p><strong>Fall 2027 group:</strong> keynote live on August 28, 2027. Recorded sessions open September 1. Live classes run September 18, 2027 to May 13, 2028, 12:00–2:00 p.m. Eastern.</p>
+<p><strong>PREVIEW: the full list of 2027–28 session dates from Deborah's schedule goes here.</strong> Sessions whose teacher is not yet confirmed are listed as "Guest Teacher".</p>
 </details>
