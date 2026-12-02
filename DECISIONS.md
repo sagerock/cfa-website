@@ -922,3 +922,12 @@ answer may still have created the subscription, so the office alert then says to
 in Authorize.Net before building one (two would bill the participant twice). The
 alert subject now names the program instead of always "Starlight". Watch the first
 real plan sale after this.
+
+## 2026-12-02 — WLD program page gets its own .astro page
+Caitlin asked for the 2026 Yuba River photos as a carousel and the page restyled like
+/mentor-training/, keeping all WLD text, dates, schedules and contacts. The spine template
+can't do that layout, so `src/pages/programs/waldorf-leadership-development.astro` now builds
+the page and `programs/[slug].astro` skips that slug. The spine `.md` stays as the rollback
+copy (marked not rendered). Rollback: delete the new page and the one-line exclusion, or
+git revert. Open gap: the doorbell's WLD edit scope still names the spine `.md`; moving it is
+a direct-session change with Sage (doorbell edits never come from email).

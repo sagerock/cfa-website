@@ -10,6 +10,14 @@
 // programs/[slug].astro. Delete this file and the one-line exclusion in
 // [slug].astro (or git revert the commit) to bring it back.
 import Base from '../../layouts/Base.astro';
+import { FACULTY_TAG } from '../../data/programMeta.js';
+import facultyData from '../../data/faculty.json';
+
+const FACULTY_KEY = FACULTY_TAG['waldorf-leadership-development'];
+const people = FACULTY_KEY
+  ? facultyData.faculty.filter((p) => p.programs.includes(FACULTY_KEY)).sort((a, b) =>
+      a.name.split(' ').pop().localeCompare(b.name.split(' ').pop()))
+  : [];
 
 const VIDEO_YOUTUBE_ID = 'M58moCi_YNg';
 const KAREN_MAIL = 'mailto:karen@centerforanthroposophy.org?subject=Waldorf%20Leadership%20Development';
@@ -82,8 +90,8 @@ const testimonials = [
         <ul class="wl-facts">
           <li><strong>The 2027-28 cohort begins May 8, 2027</strong></li>
           <li>Registration opens January 4, 2027</li>
-          <li>Spring 2027 residency: Keene, NH, April 23 – 26, 2027</li>
-          <li>Full program $2,650 · Online only $1,250</li>
+          <li>Current cycle: May 2026 – April 2027; spring residency in Keene, NH, April 23 – 26, 2027</li>
+          <li>Tuition for 2026-27 cycle: full program $2,650 · online only $1,250</li>
         </ul>
         <div class="wl-actions">
           <a class="btn" href={KAREN_MAIL}>Ask Karen about joining</a>
@@ -102,7 +110,7 @@ const testimonials = [
       <div><strong>Online</strong><span>sessions on Saturdays, 12 – 1:15 PM Pacific</span></div>
       <div><strong>In person</strong><span>residency weekends at host schools</span></div>
       <div><strong>Certificate</strong><span>from CfA, a full member of AWSNA Institute</span></div>
-      <div><strong>20%</strong><span>discount for school groups of 3 or more</span></div>
+      <div><strong>Groups</strong><span>discounts for 3 or more from one school</span></div>
     </div>
   </section>
 
@@ -139,10 +147,10 @@ const testimonials = [
       </div>
     </div>
     <div class="wl-carousel" data-carousel>
-      <div class="wl-track" data-track tabindex="0" aria-label="Photos from the 2026 Yuba River residency">
+      <div class="wl-track" data-track tabindex="0" role="region" aria-roledescription="carousel" aria-label="Photos from the 2026 Yuba River residency">
         {yuba.map((p, i) => (
           <figure class="wl-slide" aria-label={`Photo ${i + 1} of ${yuba.length}`}>
-            <img src={p.src} alt={p.alt} width={p.w} height={p.h} loading="lazy" />
+            <img src={p.src} alt={p.alt} width={p.w} height={p.h} />
           </figure>
         ))}
       </div>
@@ -165,6 +173,8 @@ const testimonials = [
       <h2 id="about-title">Upcoming cohort: WLCD 2027-28</h2>
       <p class="wl-about-sub">The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027,
         giving four months to plan before the cycle begins.</p>
+      <p class="wl-about-note">The Spring 2027 Residency and 2026-27 tuition shown here belong to the
+        current May 2026 – April 2027 cycle.</p>
     </div>
     <div class="wl-prose">
       <p>With a blend of face-to-face and online professional development and training, attendees build
@@ -268,7 +278,9 @@ const testimonials = [
       <details>
         <summary>Financial Aid</summary>
         <p>Limited Financial Aid is available upon request. To inquire, please fill out and submit the
-          Waldorf Leadership Development Financial Aid Application.</p>
+          Waldorf Leadership Development Financial Aid Application. To request it, email
+          <a href="mailto:milan@centerforanthroposophy.org?subject=WLD%20Financial%20Aid%20Application">Milan</a>
+          or <a href="mailto:karen@centerforanthroposophy.org?subject=WLD%20Financial%20Aid%20Application">Karen</a>.</p>
       </details>
       <details>
         <summary>Cancellations</summary>
@@ -303,7 +315,13 @@ const testimonials = [
       </li>
     </ul>
     <h3 class="wl-faculty-h">Faculty</h3>
-    <p>The guest speakers and artistic leaders: <a href="https://centerforanthroposophy.org/about/faculty/#leadership">Read Faculty Bios</a></p>
+    <p>The guest speakers and artistic leaders:</p>
+    {people.length > 0 && (
+      <>
+        <p class="wl-faculty-names">{people.map((p) => p.name).join(' · ')}</p>
+        <p><a class="wl-text-link" href={`/faculty?program=${FACULTY_KEY}`}>Read Faculty Bios: all {people.length} WLD faculty <span aria-hidden="true">→</span></a></p>
+      </>
+    )}
   </section>
 
   <section class="wl-voices" aria-labelledby="voices-title">
@@ -336,12 +354,15 @@ const testimonials = [
     const track = root.querySelector('[data-track]');
     const slides = [...root.querySelectorAll('.wl-slide')];
     const dots = [...root.querySelectorAll('[data-dot]')];
-    const current = () => Math.round(track.scrollLeft / track.clientWidth);
+    let index = 0;
+    let settle;
+    const current = () => index;
+    const mark = () => dots.forEach((d, i) => d.setAttribute('aria-pressed', i === index ? 'true' : 'false'));
     const go = (i) => {
-      const n = (i + slides.length) % slides.length;
-      track.scrollTo({ left: n * track.clientWidth, behavior: 'smooth' });
+      index = (i + slides.length) % slides.length;
+      track.scrollTo({ left: index * track.clientWidth, behavior: 'smooth' });
+      mark();
     };
-    const mark = () => dots.forEach((d, i) => d.setAttribute('aria-current', i === current() ? 'true' : 'false'));
     root.querySelector('[data-prev]').addEventListener('click', () => go(current() - 1));
     root.querySelector('[data-next]').addEventListener('click', () => go(current() + 1));
     dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
@@ -349,7 +370,11 @@ const testimonials = [
       if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
     });
-    track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    // Swipes: sync the index once scrolling settles, not mid-animation.
+    track.addEventListener('scroll', () => {
+      clearTimeout(settle);
+      settle = setTimeout(() => { index = Math.round(track.scrollLeft / track.clientWidth); mark(); }, 120);
+    }, { passive: true });
     mark();
   });
 </script>
@@ -382,6 +407,8 @@ const testimonials = [
   .wl-prose p { margin-top: 0; margin-bottom: 16px; }
   .wl-prose h3 { font-size: 22px; margin: 28px 0 10px; }
   .wl-about-sub { color: var(--green-ink); font: italic 19px/1.5 var(--serif); margin-top: 14px; max-width: 34ch; }
+  .wl-about-note { color: var(--soft); font: 14px/1.5 var(--sans); margin-top: 12px; max-width: 40ch; }
+  .wl-faculty-names { color: var(--soft); font-size: 16px; line-height: 1.6; max-width: 90ch; }
   .wl-note-strong { border-left: 4px solid var(--gold); background: var(--raised); padding: 14px 18px; border-radius: 0 12px 12px 0; font: 600 16px/1.5 var(--sans); margin: 18px 0 22px; }
 
   .wl-video-frame { position: relative; aspect-ratio: 16 / 9; max-width: 920px; margin-top: 22px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
@@ -398,7 +425,7 @@ const testimonials = [
   .wl-arrow:hover { border-color: var(--green); }
   .wl-dots { display: flex; gap: 8px; }
   .wl-dot { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; }
-  .wl-dot[aria-current='true'] { background: var(--gold); }
+  .wl-dot[aria-pressed='true'] { background: var(--gold); }
   .wl-photo-caption { color: var(--soft); font: italic 14px var(--serif); margin-top: 10px; }
 
   .wl-photos { padding-top: 72px; }

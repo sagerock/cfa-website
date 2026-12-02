@@ -6,6 +6,9 @@ slug: waldorf-leadership-development
 order: 9
 ---
 
+<!-- NOT RENDERED since 2026-12-02: /programs/waldorf-leadership-development/ is built from
+src/pages/programs/waldorf-leadership-development.astro. Edit that file; this body is the rollback copy. -->
+
 ## Waldorf Leadership and Community Development
 
 ### Cultivate your capacity to serve in leadership positions.
