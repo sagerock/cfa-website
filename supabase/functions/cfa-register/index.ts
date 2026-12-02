@@ -188,6 +188,46 @@ const PROGRAM_DEFINITIONS: Record<string, ProgramDefinition> = {
       "before your next session.",
     ],
   },
+  // Explorations 2027 (jax-items #5505/#5191; Deborah via Caitlin 2026-11-30). One program per
+  // cohort so rosters, attendance and Zoom stay separate; the participant picks Spring or Fall on
+  // /register/explorations-2027/. Offers: "full" and "plan" (10 installments), amounts from the
+  // offer rows ($975 / 10 x $115 per Caitlin 11/30, Milan to confirm). NOT DEPLOYED (preview branch).
+  "explorations-spring-2027": {
+    key: "explorations-spring-2027",
+    platform: "native",
+    platformId: "explorations-spring-2027",
+    title: "Explorations Spring 2027",
+    chargeDescription: "Explorations Spring 2027",
+    emailSubject: "Your Explorations registration",
+    portal: false,
+    locale: "en",
+    testOfferCodes: new Set(["full"]),
+    signedInRedirect: null,
+    details: [
+      "Explorations, Spring 2027 cohort, online with Program Director Deborah Dornemann.",
+      "  Opens March 20, 2027, with a live keynote from Torin Finser. Live sessions run 12:00-2:00 p.m. Eastern on set weekend dates.",
+      "",
+      "Deborah will send the welcome letter, schedule and Zoom details to this email address.",
+    ],
+  },
+  "explorations-fall-2027": {
+    key: "explorations-fall-2027",
+    platform: "native",
+    platformId: "explorations-fall-2027",
+    title: "Explorations Fall 2027",
+    chargeDescription: "Explorations Fall 2027",
+    emailSubject: "Your Explorations registration",
+    portal: false,
+    locale: "en",
+    testOfferCodes: new Set(["full"]),
+    signedInRedirect: null,
+    details: [
+      "Explorations, Fall 2027 cohort, online with Program Director Deborah Dornemann.",
+      "  Opens August 28, 2027. Live sessions run 12:00-2:00 p.m. Eastern on set weekend dates.",
+      "",
+      "Deborah will send the welcome letter, schedule and Zoom details to this email address.",
+    ],
+  },
   // Kairos Emergency Pedagogy Module 2 (Bernd Ruf), in person, Wilton NH,
   // July 2-4, 2027 (Caitlin 2026-11-14). One public program; the optional $45
   // EPWB certificate is its own offer and no discount reduces it
