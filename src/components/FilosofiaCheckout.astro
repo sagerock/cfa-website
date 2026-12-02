@@ -486,6 +486,9 @@ const sessions = [
     if (response.status === 202) {
       setStatus('No vuelvas a enviar el pago. El resultado necesita revisión manual. Escribe a la oficina de CfA e incluye esta referencia: ' + (result.registration_id || ''), 'error');
       return;
+    } else if (result.error === 'program_full') {
+      setStatus('El curso ya está completo (20 participantes) y no se hizo ningún cargo. Escribe a office@centerforanthroposophy.org para entrar en la lista de espera.', 'error');
+      return;
     } else if (result.error === 'registration_pending') {
       setStatus('No vuelvas a enviar el pago. Ya hay una inscripción de este mismo proceso en revisión. Escribe a la oficina de CfA e incluye esta referencia: ' + (result.registration_id || ''), 'error');
       return;
