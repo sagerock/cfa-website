@@ -556,6 +556,7 @@ if (!PROGRAMS.includes(program)) throw new Error(`Unknown Explorations program: 
   }
   form.addEventListener('input', trackCheckoutStart, { once: true });
 
+  let paymentInitialized = false;
   async function initialize() {
     try {
       const configHeaders = new Headers({ Accept: 'application/json' });
@@ -603,6 +604,8 @@ if (!PROGRAMS.includes(program)) throw new Error(`Unknown Explorations program: 
         setStatus('The registration form is ready for review, but payment credentials are not fully configured.', 'error');
         return;
       }
+      // A cohort switch only reloads the offers; Accept.js and Turnstile are set up once.
+      if (paymentInitialized) return;
       setHidden(sandboxNote, config.payment.environment !== 'sandbox');
       setHidden(productionTestNote, !config.payment.test_mode);
       paymentButton.classList.add('AcceptUI');
@@ -628,6 +631,7 @@ if (!PROGRAMS.includes(program)) throw new Error(`Unknown Explorations program: 
       }
       await loadScript(config.payment.accept_script);
       paymentButton.disabled = false;
+      paymentInitialized = true;
       updateSelection();
     } catch {
       offerList.innerHTML = '<p class="loading-copy error-copy">Registration options are unavailable right now. Please contact the CfA office.</p>';
@@ -648,8 +652,6 @@ if (!PROGRAMS.includes(program)) throw new Error(`Unknown Explorations program: 
       const cohortSummary = document.getElementById('summary-cohort');
       if (cohortSummary) cohortSummary.textContent = COHORT_LABELS[PROGRAM_KEY];
       offerList.innerHTML = '<p class="loading-copy">Loading registration options…</p>';
-      // TODO before mounting: initialize() also loads Accept.js/Turnstile; make the reload fetch
-      // only the offers (split initialize into loadOffers + setupPayment) so a switch doesn't re-render Turnstile.
       initialize();
     });
   });
