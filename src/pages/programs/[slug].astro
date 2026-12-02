@@ -50,7 +50,7 @@ const contactHref = `/contact?program=${encodeURIComponent(d.navLabel)}`;
         </div>
       </header>
       {d.heroImage && (
-        <div class="wrap"><figure class="prog-heroimg"><img src={d.heroImage} alt="" /></figure></div>
+        <div class="wrap"><figure class="prog-heroimg"><img src={d.heroImage} alt={d.heroAlt ?? ""} /></figure></div>
       )}
 
       <section class="band">

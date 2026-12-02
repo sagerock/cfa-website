@@ -13,6 +13,7 @@ const spine = defineCollection({
     tagline: z.string().optional(),
     category: z.string().optional(),
     heroImage: z.string().optional(),
+    heroAlt: z.string().optional(),
     facts: z.array(z.object({ label: z.string(), value: z.string() })).optional(),
     director: z.string().optional(),
     directorRole: z.string().optional(),

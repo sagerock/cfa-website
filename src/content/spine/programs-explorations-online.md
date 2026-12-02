@@ -6,7 +6,8 @@ slug: explorations-online
 order: 1
 category: "Introductory Program"
 tagline: "Deepen your understanding of the life of spirit through study, self-development, and the practice of the arts."
-heroImage: "/images/home-arts-painting.webp"  # PREVIEW: replace with a painting or drawing from Caitlin's options
+heroImage: "/images/explorations-hero-dancing-figures.webp"
+heroAlt: "Pastel painting of three figures dancing in warm light"
 facts:
   - label: "Format"
     value: "Online — live and recorded sessions"
@@ -35,8 +36,6 @@ testimonials:
   - quote: "Each week is truly a gift of true learning. I so appreciate how each weekend builds and layers from the previous weeks in such an intentional way — these complex understandings have been made accessible to us as teachers in a meaningful and thoughtful way."
     who: "Explorations participant"
 ---
-
-> **PREVIEW** — top image: placeholder until Caitlin sends painting or drawing options from the photo folder.
 
 ## Step into a transformative journey
 
