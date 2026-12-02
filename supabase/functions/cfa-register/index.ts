@@ -48,6 +48,8 @@ type ProgramDefinition = {
   // registered" note with the details, never a receipt. No Meta Purchase and
   // no per-registration staff notice; staff get the scheduled roster updates.
   freeEvent?: boolean;
+  // Course cap: registrations (paid or in progress) at which new orders are refused.
+  capacity?: number;
   // A free event that keeps taking sign-ups after it has happened: from
   // `endsAt` on, the confirmation uses this subject and these details (the
   // recording, no Zoom link) in place of the live-event ones.
@@ -131,6 +133,8 @@ const PROGRAM_DEFINITIONS: Record<string, ProgramDefinition> = {
     portal: false,
     locale: "es",
     testOfferCodes: new Set(["curso-completo", "curso-completo-2-pagos"]),
+    // Eduardo takes 20; at 20 the page offers the waitlist (Caitlin Rooney, 2026-12-02).
+    capacity: 20,
     signedInRedirect: null,
     details: [
       "Ocho martes, del 19 de enero al 9 de marzo de 2027.",
@@ -1651,6 +1655,16 @@ Deno.serve(async (request: Request) => {
     : offersWithSessions;
   const selectedOffer = requestOffers.find((offer) => offer.code === offerCode);
   if (!selectedOffer) return json({ error: "offer_unavailable" }, 400, origin);
+
+  // Course cap. Counts paid and in-progress registrations; a production test never counts or is refused.
+  if (programDefinition.capacity && !testAuthorized) {
+    const { count: taken, error: capacityError } = await admin.from("registrations")
+      .select("id", { count: "exact", head: true })
+      .eq("client_id", CFA_CLIENT_ID).eq("program_id", program.id)
+      .in("status", ["paid", "enrollment_pending", "processing"]);
+    if (capacityError) return json({ error: "server_configuration" }, 500, origin);
+    if ((taken || 0) >= programDefinition.capacity) return json({ error: "program_full" }, 409, origin);
+  }
 
   // Seats, then price. The browser sends a count, never an amount.
   const seatResult = resolveSeatCount(selectedOffer, body.seats);
