@@ -12,8 +12,8 @@
 --     after purchase, so it always lands before the course ends on March 9.
 --
 -- Both offers are added INACTIVE (`active = false`). They go on sale with one
--- update at go-live, after (1) the Zoom room is in the receipt details, so a
--- late registrant still gets the link, and (2) the cap watch is in place:
+-- update at go-live, after (1) the Zoom room is in the receipt details (done,
+-- Room Two, 2026-12-02), and (2) the cap watch is in place:
 -- max_seats is seats per order, not a course cap, so Eduardo's cap of 20 is
 -- enforced by setting the offers inactive again at 20 registrations.
 --

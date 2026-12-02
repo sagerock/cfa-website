@@ -907,7 +907,7 @@ The plan's description gives no dollar figure because discounts (CANADA20, coupo
 - Both offers land **inactive**; go-live is one update (in the migration header) once the two gates below hold.
 - Eduardo's cap of 20 is not enforced in code (`max_seats` is per order); it is watched, and the offers are
   set `active = false` again at 20 registrations.
-- The Zoom room and recording are not confirmed yet. Before go-live the room goes into the receipt details
-  (as Biografía did), so registrants up to the first session all get the link.
+- Zoom Room Two (the Biografía room) and recorded sessions, confirmed by Caitlin Rooney 2026-12-02; both are
+  in the receipt details. At 20 the page shows a waitlist note (office@) once the offers are inactive.
 - Two-payment receipts no longer print the one remaining date twice ("y cada mes hasta" the same day):
   `residencyEmail.js` and `email.ts` add the final date only when more than one payment remains.

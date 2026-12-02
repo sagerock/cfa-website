@@ -2223,7 +2223,9 @@ Deno.serve(async (request: Request) => {
             : `${programDefinition.chargeDescription} plan`,
           description: testAuthorized
             ? `${programDefinition.key === DEFAULT_PROGRAM_KEY ? "Starlight" : programDefinition.chargeDescription} production integration test (plan)`
-            : `${programDefinition.chargeDescription} · payments 2-${installmentCount} of ${installmentCount}`,
+            : (installmentCount === 2
+              ? `${programDefinition.chargeDescription} · payment 2 of 2`
+              : `${programDefinition.chargeDescription} · payments 2-${installmentCount} of ${installmentCount}`),
         });
         plan.subscriptionId = subscription.subscriptionId;
       }
