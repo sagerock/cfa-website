@@ -1656,12 +1656,14 @@ Deno.serve(async (request: Request) => {
   const selectedOffer = requestOffers.find((offer) => offer.code === offerCode);
   if (!selectedOffer) return json({ error: "offer_unavailable" }, 400, origin);
 
-  // Course cap. Counts paid and in-progress registrations; a production test never counts or is refused.
+  // Course cap. Counts other people's paid, non-test registrations, so a buyer's own retry or
+  // duplicate still reaches the replay and already-registered answers below. A soft cap: two
+  // checkouts in the same second at 19 can both go through; staff watch the roster near the cap.
   if (programDefinition.capacity && !testAuthorized) {
     const { count: taken, error: capacityError } = await admin.from("registrations")
       .select("id", { count: "exact", head: true })
       .eq("client_id", CFA_CLIENT_ID).eq("program_id", program.id)
-      .in("status", ["paid", "enrollment_pending", "processing"]);
+      .eq("status", "paid").eq("is_test", false).neq("email", email);
     if (capacityError) return json({ error: "server_configuration" }, 500, origin);
     if ((taken || 0) >= programDefinition.capacity) return json({ error: "program_full" }, 409, origin);
   }
