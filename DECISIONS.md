@@ -891,3 +891,23 @@ ops-only edge function `cfa-event-remind` sends one reminder to one registrant. 
 "Is there a question you'd like to bring?" line out of the confirmation. Removed from the
 `mentor-training-open-house-2026-12-09` details; deployed as `cfa-register` v113, live `index.ts` diffed
 equal to the repo, every program's GET returned 200.
+
+## 2026-12-02 — La filosofía de la libertad 2027: second Spanish course, with a live two-payment offer
+
+Eduardo Yi's Spanish Explorations course (eight Tuesdays, Jan 19 - Mar 9, 2027, 7:00-8:30 pm ET, online)
+gets its own `cfa-register` entry (`filosofia-de-la-libertad-2027`, locale `es`) and migration
+`20261202130000_filosofia_libertad_spanish_registration.sql` with two offers, both closing at the first
+session: `curso-completo` ($300) and `curso-completo-2-pagos` ($300 in two monthly card payments, the second
+an ARB subscription a month after purchase). Why the plan offer is active here when Biografía's stayed
+inactive: CfA's administrator, Milan Daler, set the price and the plan on 2026-12-02 ("I would allow a
+two-installment payment plan if backed by a credit card plan set up in Authorize"), so nothing is guessed.
+The plan's description gives no dollar figure because discounts (CANADA20, coupons) split the discounted total.
+
+- The registry entry ships before any page points at the slug (unknown keys fall back to Starlight).
+- Both offers land **inactive**; go-live is one update (in the migration header) once the two gates below hold.
+- Eduardo's cap of 20 is not enforced in code (`max_seats` is per order); it is watched, and the offers are
+  set `active = false` again at 20 registrations.
+- The Zoom room and recording are not confirmed yet. Before go-live the room goes into the receipt details
+  (as Biografía did), so registrants up to the first session all get the link.
+- Two-payment receipts no longer print the one remaining date twice ("y cada mes hasta" the same day):
+  `residencyEmail.js` and `email.ts` add the final date only when more than one payment remains.

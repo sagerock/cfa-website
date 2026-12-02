@@ -82,7 +82,8 @@ function planLines(copy, plan) {
         remaining,
         plan.installmentAmount,
         formatDate(plan.nextChargeOn),
-        plan.finalChargeOn ? formatDate(plan.finalChargeOn) : '',
+        // One remaining payment has no "monthly through" date; it would repeat `next`.
+        remaining > 1 && plan.finalChargeOn ? formatDate(plan.finalChargeOn) : '',
       )
       : copy.planUnscheduled(remaining, plan.installmentAmount)),
   ];

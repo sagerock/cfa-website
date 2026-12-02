@@ -115,6 +115,35 @@ const PROGRAM_DEFINITIONS: Record<string, ProgramDefinition> = {
       "conviene tener a mano.",
     ],
   },
+  // Second Spanish Explorations course, taught by Eduardo Yi (winter 2027).
+  // Same shape as Biografía: live Zoom series, Spanish receipt, no sign-in.
+  // Offers: $300 at once, or $150 now + $150 a month later on the same card
+  // (Milan Daler, 2026-12-02). The Zoom room and recording are not confirmed
+  // yet, so the receipt promises the Zoom details before the first session.
+  "filosofia-de-la-libertad-2027": {
+    key: "filosofia-de-la-libertad-2027",
+    platform: "native",
+    platformId: "filosofia-de-la-libertad-2027",
+    title: "La filosofía de la libertad 2027",
+    // Statement descriptor: plain ASCII, as above.
+    chargeDescription: "Filosofia de la Libertad 2027",
+    emailSubject: "Tu inscripción a La filosofía de la libertad",
+    portal: false,
+    locale: "es",
+    testOfferCodes: new Set(["curso-completo", "curso-completo-2-pagos"]),
+    signedInRedirect: null,
+    details: [
+      "Ocho martes, del 19 de enero al 9 de marzo de 2027.",
+      "De 7:00 a 8:30 pm, hora del Este de EE. UU.",
+      "",
+      "Los encuentros son en línea, por Zoom. Te enviaremos el enlace a este correo",
+      "antes de la primera sesión, el 19 de enero.",
+      "",
+      "Usaremos el libro La filosofía de la libertad, versión castellana de José Llinás",
+      "(ISBN 978-987-9066-12-6), disponible en Amazon. Por favor, lee los capítulos",
+      "asignados antes de cada sesión.",
+    ],
+  },
   // Kairos Institute public course. Same shape as the Spanish course: a live
   // Zoom series, one payment, a confirmation email, no sign-in link. The Zoom
   // link is not known yet, so the receipt says it will come before the first

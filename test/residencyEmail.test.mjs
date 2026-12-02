@@ -101,6 +101,24 @@ test('an installment receipt says what is still owed, in Spanish', () => {
   assert.doesNotMatch(text, /Payment plan|Paid today|Remaining/);
 });
 
+test('a two-payment receipt does not repeat the one remaining date as "cada mes hasta"', () => {
+  // cfa-register sets finalChargeOn = nextChargeOn when there are 2 installments.
+  const text = buildResidencyEmailText({
+    ...base,
+    locale: 'es',
+    plan: {
+      installmentCount: 2,
+      firstAmount: '$150.00',
+      installmentAmount: '$150.00',
+      nextChargeOn: '2027-01-02',
+      finalChargeOn: '2027-01-02',
+      scheduled: true,
+    },
+  });
+  assert.match(text, /el 2 de enero de 2027\./);
+  assert.doesNotMatch(text, /cada mes hasta/);
+});
+
 test('an unscheduled plan promises a schedule instead of inventing a date', () => {
   const text = buildResidencyEmailText({
     ...base,

@@ -105,7 +105,7 @@ export function planEmailLines(plan: WelcomePlan) {
   if (plan.scheduled && plan.nextChargeOn) {
     lines.push(
       `Remaining: ${remaining} payments of ${plan.installmentAmount}, charged automatically to the same card`,
-      `on ${planDate(plan.nextChargeOn)}${plan.finalChargeOn ? ` and monthly through ${planDate(plan.finalChargeOn)}` : ""}.`,
+      `on ${planDate(plan.nextChargeOn)}${remaining > 1 && plan.finalChargeOn ? ` and monthly through ${planDate(plan.finalChargeOn)}` : ""}.`,
     );
   } else {
     lines.push(
