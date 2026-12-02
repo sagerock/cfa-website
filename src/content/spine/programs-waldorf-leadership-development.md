@@ -44,6 +44,15 @@ Online portion only, $1,250
 
 Graduates of the entire program receive a WLCD certificate from CfA, a full member of AWSNA Institute.
 
+<div class="photo-grid">
+<img src="/images/d099ba2b8d-wlcd-yuba-2026-pastel-workshop.webp" alt="WLCD participants working with pastels at the 2026 Yuba River residency" loading="lazy" />
+<img src="/images/92b3b57245-wlcd-yuba-2026-circle-of-paintings.webp" alt="A circle of participants' paintings laid out on the classroom floor" loading="lazy" />
+<img src="/images/ea41f7edd3-wlcd-yuba-2026-pastel-artwork.webp" alt="Pastel artwork made during the residency" loading="lazy" />
+<img src="/images/a113530172-wlcd-yuba-2026-torin-finser-session.webp" alt="Torin Finser leading a research session with the cohort" loading="lazy" />
+<img src="/images/d784cb2565-wlcd-yuba-2026-eurythmy.webp" alt="Eurythmy session at the residency" loading="lazy" />
+<img src="/images/a2a3e24ff7-wlcd-yuba-2026-participants-drawing.webp" alt="Participants drawing together at Yuba River Charter School" loading="lazy" />
+</div>
+
 [ASK KAREN ABOUT JOINING](mailto:karen@centerforanthroposophy.org?subject=Waldorf%20Leadership%20Development)
 
 [VIEW / DOWLOAD DETAILED FLIER](/files/7b93fbeb61-wlcd-2026-27-yuba-river.pdf)
