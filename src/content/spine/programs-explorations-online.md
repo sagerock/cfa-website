@@ -52,9 +52,59 @@ Study anthroposophy, practice the arts, and grow alongside seekers from around t
 
 **Registration closes Friday, August 27, 2027** for both cohorts.
 
-**PREVIEW: the full list of live session dates goes here**, with the session names and teachers (TBA where a guest teacher is not yet named). [Download the full schedule (PDF)](#) — PREVIEW: link to Caitlin's PDF.
+Every session date is listed below under **Full 2027–28 schedule**. [Download the full schedule (PDF)](#) — PREVIEW: link to Caitlin's PDF.
 
 </div>
+
+## Full 2027–28 schedule
+
+Live sessions meet 12:00–2:00 p.m. Eastern (9:00–11:00 a.m. Pacific) unless noted. Dates marked *recorded* are recorded sessions, not live.
+
+**Keynotes**
+
+- **Sat, Mar 20, 2027** — Keynote: Faith, Love and Hope, with Torin Finser (live for the spring cohort, recorded for fall)
+- **Sat, Aug 28, 2027** — Keynote: Rudolf Steiner, with a special guest; Speech with Debbie Spitulnik (live for the fall cohort, recorded for spring)
+
+**Recorded sessions** (spring cohort / fall cohort)
+
+- Meditative Practices and Self-Development (2 sessions), with Deborah Dornemann — opens April 1, 2027 / September 1, 2027
+- Art: Form Drawing and Pastel Drawing (3 sessions), with Nikki Shoneman — opens April 1, 2027 / September 1, 2027
+- Sleeping and Breathing (1 session), with Douglas Gerwin — opens May 1, 2027 / September 1, 2027
+
+**2027**
+
+- **Sat, Sep 18** — Meeting the Social and Emotional Needs of Children Today, with Kim John Payne; Eurythmy with Leonore Russell
+- **Sun, Sep 19** *(live and recorded)* — Meeting the Social and Emotional Needs of Children Today, with Kim John Payne (recorded); Eurythmy with Leonore Russell (live, 12:00–1:00 p.m.)
+- **Sat, Sep 25** *(live and recorded)* — Meeting the Social and Emotional Needs of Children Today, with Kim John Payne (recorded); Eurythmy with Leonore Russell (live, 12:00–1:00 p.m.)
+- **Sun, Sep 26** — Meeting the Social and Emotional Needs of Children Today, with Kim John Payne; Eurythmy with Leonore Russell
+- **Sat, Oct 16** — Phenomenology: Learning to See with Beginner’s Eyes, Study and Visual Arts, with Colleen O’Connors
+- **Sun, Oct 17** — Phenomenology: Learning to See with Beginner’s Eyes, Study and Visual Arts, with Colleen O’Connors
+- **Sat, Oct 23** — Phenomenology: Learning to See with Beginner’s Eyes, Study and Visual Arts, with Colleen O’Connors
+- **Sat, Nov 6** — Healing the Hurt: Learning to Support Each Other, with Heather Scott; Singing with Meg O’Dell
+- **Sun, Nov 7** *(recorded)* — Healing the Hurt: Learning to Support Each Other, with Heather Scott; Singing with Meg O’Dell
+- **Sat, Nov 13** — Healing the Hurt: Learning to Support Each Other, with Heather Scott; Singing with Meg O’Dell
+- **Sat, Dec 4** — Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik
+- **Sun, Dec 5** — Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik
+- **Sat, Dec 11** — Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik
+- **Sun, Dec 12** — Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik
+
+**2028**
+
+- **Sat, Jan 22** — Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell
+- **Sun, Jan 23** — Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell
+- **Sat, Jan 29** — Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell
+- **Sun, Jan 30** — Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell
+- **Sat, Feb 5** — Innovation Through Anthroposophical Initiatives, with Karen Atkinson; Pastel Drawing with Nikki Shoneman
+- **Sun, Feb 6** *(recorded)* — Innovation Through Anthroposophical Initiatives, with Karen Atkinson; Pastel Drawing with Nikki Shoneman
+- **Sat, Mar 4** — Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell
+- **Sat, Mar 11** — Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell
+- **Sat, Mar 25** — Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell
+- **Sat, Apr 1** — Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell
+- **Sat, Apr 22** — Parents and Community in a Waldorf School, with a Guest Teacher; Pastel Drawing with Nikki Shoneman
+- **Sun, Apr 23** *(recorded)* — Parents and Community in a Waldorf School, with a Guest Teacher; Pastel Drawing with Nikki Shoneman
+- **Sat, May 13** — Personal and Professional Development, with Deborah Dornemann; Speech with Debbie Spitulnik
+
+> **PREVIEW** — dates from Deborah’s 2027–28 schedule document. Her document gives “March 4” and “April 23” without a clear year; shown here as 2028.
 
 ### Spring cohort keynote: Torin Finser
 
@@ -103,4 +153,4 @@ You may cancel up to 15 days before the program begins for a full refund. Withdr
 
 ### Curriculum
 
-The core text is *Guided Self-Study* by Torin M. Finser, a compilation from Steiner's basic books (*How to Know Higher Worlds*, *Theosophy*, and *Intuitive Thinking as a Spiritual Path*). Themes include meditative practices and self-development, and practical thinking. The session-by-session schedule is in the Key dates section above; the reading and materials lists come with your welcome letter.
+The core text is *Guided Self-Study* by Torin M. Finser, a compilation from Steiner's basic books (*How to Know Higher Worlds*, *Theosophy*, and *Intuitive Thinking as a Spiritual Path*). Themes include meditative practices and self-development, and practical thinking. The session-by-session schedule is in the Full 2027–28 schedule section above; the reading and materials lists come with your welcome letter.
