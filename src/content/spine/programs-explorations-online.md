@@ -145,7 +145,7 @@ Explorations is designed for beginners and those early in their journey. We welc
 
 Tuition is **$975** paid in full, or **10 monthly payments of $115**.
 
-Credit card payments carry a 3% surcharge on top of tuition. Paying by Zelle or ACH avoids it.
+Credit card payments carry a 3% surcharge. Paying by Zelle, ACH or a mailed paper check avoids it. Make checks payable to the Center for Anthroposophy and mail them to 29 N. Lincoln St., Keene, NH 03431.
 
 - **Financial aid:** to ask for help, use the financial aid request on the registration page. Deborah and Milan review it and send you an invoice and payment schedule with their decision.
 
