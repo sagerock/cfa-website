@@ -118,8 +118,8 @@ const PROGRAM_DEFINITIONS: Record<string, ProgramDefinition> = {
   // Second Spanish Explorations course, taught by Eduardo Yi (winter 2027).
   // Same shape as Biografía: live Zoom series, Spanish receipt, no sign-in.
   // Offers: $300 at once, or $150 now + $150 a month later on the same card
-  // (Milan Daler, 2026-12-02). The Zoom room and recording are not confirmed
-  // yet, so the receipt promises the Zoom details before the first session.
+  // (Milan Daler, 2026-12-02). Room Two (the Biografía room) and recorded
+  // sessions per Caitlin Rooney, 2026-12-02.
   "filosofia-de-la-libertad-2027": {
     key: "filosofia-de-la-libertad-2027",
     platform: "native",
@@ -136,8 +136,9 @@ const PROGRAM_DEFINITIONS: Record<string, ProgramDefinition> = {
       "Ocho martes, del 19 de enero al 9 de marzo de 2027.",
       "De 7:00 a 8:30 pm, hora del Este de EE. UU.",
       "",
-      "Los encuentros son en línea, por Zoom. Te enviaremos el enlace a este correo",
-      "antes de la primera sesión, el 19 de enero.",
+      "Nos reunimos por Zoom en esta sala: https://centerforanthroposophy.org/zoomroom2",
+      "Guarda este enlace: es el mismo para las ocho sesiones.",
+      "Las sesiones se graban.",
       "",
       "Usaremos el libro La filosofía de la libertad, versión castellana de José Llinás",
       "(ISBN 978-987-9066-12-6), disponible en Amazon. Por favor, lee los capítulos",
