@@ -8,7 +8,10 @@ import coursesData from '../../data/courses.json';
 
 export async function getStaticPaths() {
   const pages = await getCollection('spine', (e) =>
-    ['programs', 'residency'].includes(e.data.section)
+    ['programs', 'residency'].includes(e.data.section) &&
+    // Has its own page: src/pages/programs/waldorf-leadership-development.astro
+    // (Caitlin 2026-12-02). Remove this line to bring back the spine version.
+    e.data.slug !== 'waldorf-leadership-development'
   );
   return pages.map((e) => ({ params: { slug: e.data.slug }, props: { entry: e } }));
 }

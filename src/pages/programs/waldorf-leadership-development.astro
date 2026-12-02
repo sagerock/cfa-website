@@ -1,0 +1,464 @@
+---
+// Waldorf Leadership and Community Development (WLD / WLCD) program page.
+// Caitlin asked 2026-12-02 for a carousel of the 2026 Yuba River residency
+// photos and a restyle following the /mentor-training/ layout, keeping the
+// existing WLD text, dates, schedules, financial aid and Torin/Karen/faculty
+// content, adding the YouTube video and three old-site photos.
+//
+// Rollback: the previous version is the spine entry
+// src/content/spine/programs-waldorf-leadership-development.md, rendered by
+// programs/[slug].astro. Delete this file and the one-line exclusion in
+// [slug].astro (or git revert the commit) to bring it back.
+import Base from '../../layouts/Base.astro';
+
+const VIDEO_YOUTUBE_ID = 'M58moCi_YNg';
+const KAREN_MAIL = 'mailto:karen@centerforanthroposophy.org?subject=Waldorf%20Leadership%20Development';
+
+const yuba = [
+  { src: '/images/d099ba2b8d-wlcd-yuba-2026-pastel-workshop.webp', alt: 'WLCD participants working with pastels at the 2026 Yuba River residency', w: 1024, h: 768 },
+  { src: '/images/92b3b57245-wlcd-yuba-2026-circle-of-paintings.webp', alt: "A circle of participants' paintings laid out on the classroom floor", w: 1024, h: 768 },
+  { src: '/images/ea41f7edd3-wlcd-yuba-2026-pastel-artwork.webp', alt: 'Pastel artwork made during the residency', w: 1005, h: 1200 },
+  { src: '/images/a113530172-wlcd-yuba-2026-torin-finser-session.webp', alt: 'Torin Finser leading a research session with the cohort', w: 1024, h: 768 },
+  { src: '/images/d784cb2565-wlcd-yuba-2026-eurythmy.webp', alt: 'Eurythmy session at the residency', w: 768, h: 1024 },
+  { src: '/images/a2a3e24ff7-wlcd-yuba-2026-participants-drawing.webp', alt: 'Participants drawing together at Yuba River Charter School', w: 1024, h: 768 },
+];
+
+const audience = [
+  ['Newly hired school administrators', 'and administrative staff in admissions, HR, business, development, marketing, etc.'],
+  ['Experienced administrators', 'seeking renewal and further professional development.'],
+  ['Past Explorations and Building Bridges program graduates', 'wishing to focus on Waldorf administration and leadership.'],
+  ['Pedagogical leaders:', 'school directors, faculty chair, college chair, section chairs, principal (public Waldorf), and committee chairs.'],
+  ['Trustees', 'seeking greater collaboration among school decision making groups.'],
+  ['Lead parents', 'who wish to serve their school in present or future leadership roles.'],
+];
+
+const topics = [
+  { h: 'Leadership Development', items: ['Group dynamics and leadership styles', 'Management and Leadership', 'Leadership for Change: Innovation', 'Taking Initiative', 'Collaborative and change in an independent WS', 'Managing through change in a public WS', 'Above topics also covered in eurythmy in the workplace and social color and clay workshops'] },
+  { h: 'Finances', items: ['Social finance', 'Fundraising', 'Board work'] },
+  { h: 'HR', items: ['Rhythms of Administration and HR', 'Professional development and mentoring/evaluation', 'HR best practices', 'Collegial relationships and social well being', 'Role play and small group work'] },
+  { h: 'Community Development', items: ['Building a Community of parents and teachers', 'Fostering the Cultural Sphere in 3 folding', 'Many exercises in eurythmy in the workplace'] },
+  { h: 'DEI', items: ['Working with differences/inclusion', 'DEI in the workplace', 'Facilitation'] },
+  { h: 'Conflict resolution', items: ['Communication and conflict', 'Mediation', 'The difficult conversation', 'Karmic considerations'] },
+  { h: 'Strategic Leadership', items: ['Tactical vs strategic leadership', 'Decision making', 'Change, personal and organizational', 'Planetary influences', 'Whole systems approaches', 'Oversight, Accountability, and Responsibility'] },
+  { h: 'Communication', items: ['Roadblocks to listening', 'Giving and receiving feedback', 'Working with Resistance to change', 'Copper ball exercise in eurythmy social arts'] },
+];
+
+const testimonials = [
+  { quote: 'This course provides a practical and spiritual curriculum so that admin and board members can enter into the life of the school, be nourished by their participation in work that may not always be as rewarding as working with the children, and also to not feel that they have to abdicate all agency to teachers because of their lack of knowledge about Waldorf Education and Anthroposophy.', who: 'Cathy O’Neill' },
+  { quote: 'Torin Finser brings a heartfelt study of leadership to his Renewal students. Even over Zoom, he engages us in reflective self-awareness and our call to initiative to find the ‘light-filled center of our being’ and then to share that understanding and gifts with the world.', who: 'Julie Pepe-Phelps' },
+  { quote: 'This was a wonderful course that provided a deeper understanding of the organism of a Waldorf school. I will carry both the theory, and the practical applications, with me into the coming years. I am grateful to Torin, Leonore, and the many guest speakers. I made some great connections in the breakout rooms with amazing folks from around the world. Many thanks.', who: 'Anya Tuton' },
+  { quote: 'The thoughtful, heart-centered, comprehensive and compelling nature of this training is astounding! I sense that the time and resources invested will pay dividends for a lifetime.', who: 'Elsa Dooling' },
+  { quote: 'Waldorf Administration and Leadership is an invaluable course for those working in any capacity of a Waldorf organization.', who: 'Karra Williams' },
+  { quote: 'The Waldorf Administration and Leadership training has been an essential component of my professional path as a leader in service.' },
+  { quote: 'Waldorf administrator turn over is often high with an average of 3-5 years. This training provides the knowledge, support, and inner work to support longevity in the field and the passion to progress the movement.' },
+  { quote: 'I would highly recommend this training for leaders, not only in Waldorf schools, but anyone looking to lead with heart and compassion in their life’s work.', who: 'Laura Cruz, Program graduate' },
+  { quote: 'This program was instrumental in helping to weave together the threads of leadership. It was rejuvenating to explore these topics with other leaders on the continent and from international settings.' },
+  { quote: 'I am newer to Waldorf administration, coming into the role at the beginning of the pandemic. The Leadership Program has provided me with excellent resources through presentations by some of the most capable Waldorf educators, leaders, and administrators in the movement. Every presentation brought tools and information directly relevant to my work. Many of these presentations fundamentally changed or strengthened my understanding of how I can best support my school and its work. Additionally, the in-person residency in Keene, NH, offered an opportunity to connect more deeply with the other program participants, building relationships and connections with peers from across North America. In administration, we can become siloed in our schools, without many direct peers within each school. Having sudden access to many peers, learning from and supporting each other, building our knowledge together, and sharing our experiences and biographies with one another, has been a gift.' },
+  { quote: 'The administrative training is a welcome extension of the teacher training I received so many years ago. It is vitally important that the administrators leading our schools have a place to meet, to discuss their unique journey and explore how the Waldorf pedagogy is applied in this ever-changing realm. I loved the practical and the philosophical mix of materials covered in this training. The instructors came from a variety of backgrounds and brought expert insights into the conversation. The strong undercurrent of respect for the incredible challenges administrators face on a daily basis had a powerful therapeutic effect and the various topics covered met us every single time in real, practical ways but also inspired us to continue to strive towards the ideal, but without a sense of overwhelm. Healthiest professional development I have experienced in years. This training is the best gift a board could give to their administrative staff. And the best gift an administrator can give to themselves!' },
+  { quote: 'The course was extremely valuable, not only in terms of content that was highly relevant to my current administrative work, but also as an opportunity to meet others doing the same kind of work at a huge number of locations.' },
+  { quote: 'The unique element of this training for me was the support it gave me as a branch chair, a pedagogical leader still working in the classroom, but also in the realm of administration and adult relationships. Teachers train to teach, and then get thrust into being branch chairs; College chairs, committee chairs, etc., and would benefit greatly from the skills and topics covered in this course. Also, in a busy world, the rhythm of a one hour and change session every other week was really do-able and was a grounding rhythm. Finally, the opportunity this summer to participate in the work with Cherie and Petna Ndaliko, Decomposing the Colonial Gaze, was extraordinarily rich and eye and heart opening.' },
+  { quote: 'This was just what our admin team needed. A training to share and a base to build upon. Each presenter was well prepared and the use of Zoom was well handled. The addition of our live session in October, and soon in April, was also important, and the group work with the eurythmy and artistic endeavors were a wonderful balance.', who: 'School Director/Administrator' },
+  { quote: 'All schools, whether aware of Waldorf pedagogy or not, would greatly benefit from their teacher and administrative leaders attending this course.' },
+  { quote: 'The Waldorf Administration and Leadership Development Program has been a deeply enriching and supportive series of courses geared directly to the improvement of my administrative practice for our Waldorf-inspired Charter school. There have been an abundance of amazing speakers and professionals, experienced in the various realms of school leadership. The collegiality component in small group discussions was also a huge support to me this year. This program truly serves the Head, Heart, and Hands of current Waldorf school leaders.' },
+  { quote: 'Looking for ways to improve your leadership skills working out of Waldorf principals? Public or private, an initiative or a seasoned school, the leadership training has you covered. Practical, knowledgeable faculty, financially viable in the ease of your home. This is a much needed training for anyone in leadership of a Waldorf school.' },
+  { quote: 'This program taught me so much about the value and nature of leadership in our time and what it means to take on that mantle.' },
+];
+---
+
+<Base
+  title="Waldorf Leadership Development — Center for Anthroposophy"
+  description="Waldorf Leadership and Community Development: an online and low-residency program for Waldorf school administrators, staff, trustees and pedagogical leaders."
+  current="/programs"
+>
+  <header class="wl-hero">
+    <div class="wrap wl-hero-grid">
+      <div>
+        <p class="eyebrow wl-kicker">Waldorf Leadership Development</p>
+        <h1>Waldorf Leadership and Community Development</h1>
+        <p class="wl-sub">Cultivate your capacity to serve in leadership positions.</p>
+        <p class="wl-lede">This highly-regarded <strong>online and low-residency</strong> Educational
+          Leadership Program is designed to support independent and public Waldorf school administrators,
+          staff, trustees, and pedagogical leaders to develop, expand, and deepen leadership skills.</p>
+        <ul class="wl-facts">
+          <li><strong>The 2027-28 cohort begins May 8, 2027</strong></li>
+          <li>Registration opens January 4, 2027</li>
+          <li>Spring 2027 residency: Keene, NH, April 23 – 26, 2027</li>
+          <li>Full program $2,650 · Online only $1,250</li>
+        </ul>
+        <div class="wl-actions">
+          <a class="btn" href={KAREN_MAIL}>Ask Karen about joining</a>
+          <a class="wl-text-link" href="/files/7b93fbeb61-wlcd-2026-27-yuba-river.pdf">View / download detailed flier <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="wl-hero-art">
+        <img src="/images/wld/yimg-4307.webp" width="2048" height="1536" fetchpriority="high"
+          alt="Waldorf Leadership participants talking together around classroom desks at a residency." />
+      </figure>
+    </div>
+  </header>
+
+  <section class="wl-strip" aria-label="The program at a glance">
+    <div class="wrap wl-strip-grid">
+      <div><strong>Online</strong><span>sessions on Saturdays, 12 – 1:15 PM Pacific</span></div>
+      <div><strong>In person</strong><span>residency weekends at host schools</span></div>
+      <div><strong>Certificate</strong><span>from CfA, a full member of AWSNA Institute</span></div>
+      <div><strong>20%</strong><span>discount for school groups of 3 or more</span></div>
+    </div>
+  </section>
+
+  <section class="wrap wl-section wl-video" aria-labelledby="video-title">
+    <p class="eyebrow">Watch</p>
+    <h2 id="video-title">A look at the program</h2>
+    <div class="wl-video-frame">
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${VIDEO_YOUTUBE_ID}?rel=0`}
+        title="Waldorf Leadership Development video"
+        loading="lazy"
+        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </section>
+
+  <section class="wrap wl-section wl-two" aria-labelledby="yuba-title">
+    <div>
+      <p class="eyebrow">Announcing</p>
+      <h2 id="yuba-title">Program &amp; Residency at Yuba River Charter School, Grass Valley, CA</h2>
+      <p class="wl-note-strong">Yuba River WLCD September Residency has reached its capacity and registration is now closed.</p>
+      <div class="wl-prose">
+        <p>Please join us for this pioneering hybrid program offered on the beautiful campus of Yuba
+          River Charter School from September 18, 19, 20, 2026: 8:30 am – 5pm daily.</p>
+        <p><strong>First residency dates and times:</strong> September 18, 19, 20, 2026: 8:30 am – 5pm daily.
+          A second residency may be offered in 2027.</p>
+        <p><strong>Virtual sessions dates and times:</strong> Starts May 9, 2026: 12- 1:15 pm Pacific Time.
+          Also 1- 2 Saturdays per month between September and March: 12 pm-1:15 pm PT.</p>
+        <p><strong>Tuition:</strong> 1st Residency portion only, $850 · Online portion only, $1,250 ·
+          Cost of entire program: $2,650. 20% discount for school groups of 3 or more.</p>
+        <p>Graduates of the entire program receive a WLCD certificate from CfA, a full member of AWSNA Institute.</p>
+      </div>
+    </div>
+    <div class="wl-carousel" data-carousel>
+      <div class="wl-track" data-track tabindex="0" aria-label="Photos from the 2026 Yuba River residency">
+        {yuba.map((p, i) => (
+          <figure class="wl-slide" aria-label={`Photo ${i + 1} of ${yuba.length}`}>
+            <img src={p.src} alt={p.alt} width={p.w} height={p.h} loading="lazy" />
+          </figure>
+        ))}
+      </div>
+      <div class="wl-carousel-nav">
+        <button type="button" class="wl-arrow" data-prev aria-label="Previous photo">←</button>
+        <div class="wl-dots">
+          {yuba.map((_, i) => (
+            <button type="button" class="wl-dot" data-dot={i} aria-label={`Show photo ${i + 1}`}></button>
+          ))}
+        </div>
+        <button type="button" class="wl-arrow" data-next aria-label="Next photo">→</button>
+      </div>
+      <p class="wl-photo-caption">The September 2026 residency at Yuba River Charter School.</p>
+    </div>
+  </section>
+
+  <section class="wrap wl-section wl-two" aria-labelledby="about-title">
+    <div>
+      <p class="eyebrow">About the program</p>
+      <h2 id="about-title">Upcoming cohort: WLCD 2027-28</h2>
+      <p class="wl-about-sub">The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027,
+        giving four months to plan before the cycle begins.</p>
+    </div>
+    <div class="wl-prose">
+      <p>With a blend of face-to-face and online professional development and training, attendees build
+        skills, capacities, and understanding of their vital roles in Waldorf schools.</p>
+      <p>The next cycle begins May 8, 2027, with registration opening January 4, 2027.</p>
+      <h3>Spring 2027 Residency</h3>
+      <ul>
+        <li>Gathering Waters Charter School in Keene, NH: Friday, April 23 – Monday, April 26, 2027, with Susan Eggers</li>
+      </ul>
+      <p>(Additional residency locations possible with a cohort of 15+)</p>
+      <p><strong>Please select your preferred location at registration.</strong></p>
+      <h3>What you'll experience</h3>
+      <p>The program includes workshops, guided exercises, case studies, mentoring, and presentations in
+        areas such as group dynamics, role clarity, communication, conflict resolution, navigating change
+        efforts, strategic vs. tactical decision making, community development, and collaborative
+        leadership among other topics brought by a stellar line-up of guest presenters.</p>
+      <p>For new hires in schools who do not have a Waldorf background, we strongly encourage simultaneous
+        registration for both our <a href="/programs/explorations-online">Explorations</a> and WLD programs.</p>
+    </div>
+  </section>
+
+  <section class="wl-photos" aria-label="Photographs from past residencies">
+    <div class="wrap wl-photo-grid">
+      <figure class="wl-photo-a">
+        <img src="/images/wld/yimg-4310-middle-crop-left.webp" width="2090" height="1229" loading="lazy"
+          alt="Torin Finser at a chalkboard mapping leadership themes such as common vision, student retention and conflict resolution." />
+      </figure>
+      <figure class="wl-photo-b">
+        <img src="/images/wld/yimg-4336.webp" width="2400" height="1800" loading="lazy"
+          alt="Participants joining hands in a wide circle for a eurythmy exercise in a school hall." />
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap wl-section" aria-labelledby="who-title">
+    <p class="eyebrow">Who should attend</p>
+    <h2 id="who-title">For the people who lead Waldorf schools</h2>
+    <ul class="wl-audience">
+      {audience.map(([lead, rest]) => (<li><strong>{lead}</strong> {rest}</li>))}
+    </ul>
+  </section>
+
+  <section class="wrap wl-section" aria-labelledby="topics-title">
+    <p class="eyebrow">Curriculum</p>
+    <h2 id="topics-title">Overview of Topics Covered in Presentations and Workshops</h2>
+    <div class="wl-cards">
+      {topics.map((t) => (
+        <article class="wl-card">
+          <h3>{t.h}</h3>
+          <ul>{t.items.map((item) => <li>{item}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+    <div class="wl-readings">
+      <p><strong>Text:</strong> <em>Organizational Integrity</em> by Torin Finser</p>
+      <p><strong>Suggested Readings:</strong> <em>A Simpler Way</em> by Margaret Wheatley ·
+        <em>The Fifth Discipline</em> by Peter Senge · <em>Money Can Heal</em> by Siegfried Finser</p>
+      <p><a class="wl-text-link" href="/files/a2889fe220-wld.pdf">Download Topic Overview <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+
+  <section class="wrap wl-section wl-two" aria-labelledby="cert-title">
+    <div>
+      <p class="eyebrow">Certification</p>
+      <h2 id="cert-title">WLD Certificate of Completion</h2>
+    </div>
+    <div class="wl-prose">
+      <p><strong>Full Attendance</strong> at all in-person residencies, along with a minimum of 80%
+        participation in online sessions, is required to receive a <strong>WLD Certificate</strong> of
+        Completion at the conclusion of the program.</p>
+      <p><strong>Certification for International Students:</strong> Participants attending 80% or more of
+        online sessions – including Saturday seminars – will receive a <strong>Certificate of Online
+        Participation</strong> from Center for Anthroposophy. Other participants, such as Board Members who
+        are unable to attend in-person residencies, may request this certificate through our program leadership.</p>
+      <h3>Residencies</h3>
+      <p><strong>Our next WLD cohort begins virtually May 9, 2026, 3-4:15 ET.</strong></p>
+      <p>We do a Keene, NH residency for each cohort at the end of April, a long weekend.</p>
+      <p>However, in the past two years we have started doing residencies at other sites as well: New
+        Zealand, Mountain Phoenix in Wheat Ridge, CO, and in March 27-30, 2026 at the Ocean School in Los Angeles.</p>
+      <p>If you think you might be able to host a residency at your school (15-18 student min) please
+        contact Torin M Finser <a href="mailto:torin@centerforanthroposophy.org">torin@centerforanthroposophy.org</a> for a conversation.</p>
+    </div>
+  </section>
+
+  <section class="wrap wl-section" id="schedule" aria-labelledby="schedule-title">
+    <p class="eyebrow">Current and Upcoming Cycle Schedules</p>
+    <h2 id="schedule-title">Program Schedule May 2026 - April 2027</h2>
+    <p><a class="btn" href="/files/wlcd-2026-27-program-schedule-rev-2026-10.pdf">Download Full schedule</a></p>
+    <div class="wl-faq">
+      <details open>
+        <summary>Tuition</summary>
+        <p>Tuition for 2026-27 cycle is: $2,650 for the full program; $1,250 for Online Classes only.</p>
+        <p>Tuition is discounted when paid in full at registration.</p>
+        <p>For schools interested in sending a delegation of 3 or more participants, please contact us for a discount.</p>
+        <p><em>Acceptance is on a first-come, first-served basis, and space is limited. We strongly suggest early registration.</em></p>
+        <p><strong>For more information and group discounts contact:</strong> Karen Atkinson, Program Coordinator,
+          <a href="mailto:karen@centerforanthroposophy.org">email Karen</a></p>
+        <p><strong>For registration assistance contact:</strong> Milan Daler, Administrator,
+          <a href="mailto:milan@centerforanthroposophy.org">email Milan</a> or call (603) 354-3115</p>
+      </details>
+      <details>
+        <summary>Financial Aid</summary>
+        <p>Limited Financial Aid is available upon request. To inquire, please fill out and submit the
+          Waldorf Leadership Development Financial Aid Application.</p>
+      </details>
+      <details>
+        <summary>Cancellations</summary>
+        <p>An enrolled student may withdraw from the program upon written request to
+          <a href="mailto:milan@centerforanthroposophy.org">milan@centerforanthroposophy.org</a>. Such a request must
+          be received at least 30 days prior to the beginning of the program in order to receive a refund (less
+          $75 cancellation fee). No refunds will be granted if cancellation is received within 30 days of the
+          program start date or while in session.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap wl-section" aria-labelledby="leaders-title">
+    <p class="eyebrow">Program Leadership</p>
+    <h2 id="leaders-title">Who leads the program</h2>
+    <ul class="wl-leaders">
+      <li>
+        <img src="/images/82b83834b0-torin-finser-cropped-1.jpg" alt="Portrait of Torin Finser" width="170" height="170" loading="lazy" />
+        <div>
+          <strong>Torin Finser, Ph.D.</strong>
+          <span class="wl-role">Program Director</span>
+        </div>
+      </li>
+      <li>
+        <img src="/images/mentor-training/karen-atkinson-beach.webp" alt="Portrait of Karen Atkinson" width="170" height="170" loading="lazy" />
+        <div>
+          <strong>Karen Atkinson, M.Ed.</strong>
+          <span class="wl-role">Program Coordinator</span>
+          <p>Contact Karen directly with questions about the program:
+            <a href={KAREN_MAIL}>karen@centerforanthroposophy.org</a></p>
+        </div>
+      </li>
+    </ul>
+    <h3 class="wl-faculty-h">Faculty</h3>
+    <p>The guest speakers and artistic leaders: <a href="https://centerforanthroposophy.org/about/faculty/#leadership">Read Faculty Bios</a></p>
+  </section>
+
+  <section class="wl-voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <p class="eyebrow">Testimonials</p>
+      <h2 id="voices-title">Testimonials for Waldorf Leadership Development Program</h2>
+      <div class="wl-quotes">
+        {testimonials.map((t) => (
+          <figure>
+            <blockquote>“{t.quote}”</blockquote>
+            {t.who && <figcaption>{t.who}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wl-section wl-cta">
+    <h2>Questions about joining?</h2>
+    <p>Contact Karen Atkinson, Program Coordinator, directly with questions about the program.</p>
+    <div class="wl-actions">
+      <a class="btn" href={KAREN_MAIL}>Ask Karen about joining</a>
+      <a class="wl-text-link" href="/files/7b93fbeb61-wlcd-2026-27-yuba-river.pdf">View / download detailed flier <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</Base>
+
+<script>
+  document.querySelectorAll('[data-carousel]').forEach((root) => {
+    const track = root.querySelector('[data-track]');
+    const slides = [...root.querySelectorAll('.wl-slide')];
+    const dots = [...root.querySelectorAll('[data-dot]')];
+    const current = () => Math.round(track.scrollLeft / track.clientWidth);
+    const go = (i) => {
+      const n = (i + slides.length) % slides.length;
+      track.scrollTo({ left: n * track.clientWidth, behavior: 'smooth' });
+    };
+    const mark = () => dots.forEach((d, i) => d.setAttribute('aria-current', i === current() ? 'true' : 'false'));
+    root.querySelector('[data-prev]').addEventListener('click', () => go(current() - 1));
+    root.querySelector('[data-next]').addEventListener('click', () => go(current() + 1));
+    dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+    track.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
+    });
+    track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    mark();
+  });
+</script>
+
+<style>
+  .wl-hero { border-bottom: 1px solid var(--line); background: linear-gradient(120deg, rgba(176, 126, 34, 0.12), transparent 62%); padding: 56px 0; }
+  .wl-hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 52px; align-items: center; }
+  .wl-kicker { color: var(--green-ink); }
+  .wl-hero h1 { font-size: clamp(36px, 4.6vw, 58px); letter-spacing: -0.03em; margin-top: 6px; line-height: 1.05; }
+  .wl-sub { color: var(--gold); font-family: var(--sans); font-size: 18px; letter-spacing: 0.02em; margin-top: 16px; max-width: 46ch; }
+  .wl-lede { color: var(--soft); font-size: 20px; max-width: 52ch; margin-top: 22px; }
+  .wl-facts { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 6px; font: 15px/1.6 var(--sans); }
+  .wl-facts li { padding-left: 18px; position: relative; }
+  .wl-facts li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+  .wl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
+  .wl-text-link { color: var(--green-ink); font: 600 15px var(--sans); text-underline-offset: 5px; }
+  .wl-hero-art { margin: 0; }
+  .wl-hero-art img { width: 100%; height: auto; aspect-ratio: 4 / 3.4; object-fit: cover; border-radius: 2px 48px 2px 48px; box-shadow: 0 18px 40px -24px rgba(35, 42, 36, 0.45); }
+
+  .wl-strip { border-bottom: 1px solid var(--line); background: var(--raised); }
+  .wl-strip-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; padding-top: 28px; padding-bottom: 28px; }
+  .wl-strip-grid div { display: grid; gap: 4px; }
+  .wl-strip-grid strong { color: var(--green-ink); font-size: 26px; font-weight: 600; line-height: 1.1; }
+  .wl-strip-grid span { color: var(--soft); font: 14px/1.4 var(--sans); }
+
+  .wl-section { padding-top: 72px; padding-bottom: 8px; }
+  .wl-section h2, .wl-voices h2 { font-size: clamp(28px, 3.4vw, 42px); letter-spacing: -0.02em; margin-top: 6px; }
+  .wl-two { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 52px; align-items: start; }
+  .wl-prose p, .wl-prose li { font-size: 18px; max-width: 62ch; }
+  .wl-prose p { margin-top: 0; margin-bottom: 16px; }
+  .wl-prose h3 { font-size: 22px; margin: 28px 0 10px; }
+  .wl-about-sub { color: var(--green-ink); font: italic 19px/1.5 var(--serif); margin-top: 14px; max-width: 34ch; }
+  .wl-note-strong { border-left: 4px solid var(--gold); background: var(--raised); padding: 14px 18px; border-radius: 0 12px 12px 0; font: 600 16px/1.5 var(--sans); margin: 18px 0 22px; }
+
+  .wl-video-frame { position: relative; aspect-ratio: 16 / 9; max-width: 920px; margin-top: 22px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .wl-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+  .wl-carousel { position: sticky; top: 24px; }
+  .wl-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 14px; background: var(--raised); aspect-ratio: 4 / 3; }
+  .wl-track::-webkit-scrollbar { display: none; }
+  .wl-track:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+  .wl-slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; display: grid; place-items: center; }
+  .wl-slide img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .wl-carousel-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
+  .wl-arrow { border: 1px solid var(--line); background: var(--raised); color: var(--green-ink); width: 42px; height: 42px; border-radius: 50%; font-size: 18px; cursor: pointer; }
+  .wl-arrow:hover { border-color: var(--green); }
+  .wl-dots { display: flex; gap: 8px; }
+  .wl-dot { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; }
+  .wl-dot[aria-current='true'] { background: var(--gold); }
+  .wl-photo-caption { color: var(--soft); font: italic 14px var(--serif); margin-top: 10px; }
+
+  .wl-photos { padding-top: 72px; }
+  .wl-photo-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 14px; }
+  .wl-photo-grid figure { margin: 0; }
+  .wl-photo-grid img { width: 100%; height: 360px; object-fit: cover; display: block; border-radius: 12px; }
+
+  .wl-audience { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 36px; }
+  .wl-audience li { border-top: 3px solid var(--green); background: var(--raised); border-radius: 12px; padding: 18px 20px; font-size: 16px; line-height: 1.5; }
+
+  .wl-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 30px; }
+  .wl-card { border: 1px solid var(--line); border-top: 3px solid var(--green); background: var(--raised); padding: 22px 22px 14px; border-radius: 14px; }
+  .wl-card h3 { font-size: 20px; margin: 0 0 10px; }
+  .wl-card ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
+  .wl-card li { font-size: 15px; line-height: 1.45; }
+  .wl-readings { margin-top: 26px; }
+  .wl-readings p { margin: 0 0 8px; }
+
+  .wl-faq { margin-top: 24px; border-top: 1px solid var(--line); max-width: 900px; }
+  .wl-faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+  .wl-faq summary { cursor: pointer; font: 600 17px var(--sans); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  .wl-faq summary::-webkit-details-marker { display: none; }
+  .wl-faq summary::after { content: '+'; color: var(--gold); font-size: 22px; line-height: 1; }
+  .wl-faq details[open] summary::after { content: '–'; }
+  .wl-faq details p { color: var(--soft); margin-top: 12px; max-width: 70ch; }
+
+  .wl-leaders { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 36px; }
+  .wl-leaders li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 20px; align-items: center; }
+  .wl-leaders img, .wl-initials { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; }
+  .wl-initials { display: grid; place-items: center; background: var(--chalk); color: var(--green-ink); font: 600 28px var(--sans); }
+  .wl-leaders strong { display: block; font-size: 20px; font-weight: 600; }
+  .wl-role { color: var(--gold); font: 12px var(--sans); letter-spacing: 0.1em; text-transform: uppercase; }
+  .wl-leaders p { color: var(--soft); font-size: 15px; margin-top: 6px; }
+  .wl-faculty-h { font-size: 22px; margin: 34px 0 6px; }
+
+  .wl-voices { margin-top: 72px; padding: 60px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--gold) 7%, var(--raised)); }
+  .wl-quotes { margin-top: 32px; columns: 2; column-gap: 40px; }
+  .wl-quotes figure { margin: 0 0 30px; break-inside: avoid; }
+  .wl-quotes blockquote { margin: 0; font-size: 18px; line-height: 1.55; font-style: italic; }
+  .wl-quotes figcaption { color: var(--gold); font: 13px var(--sans); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 10px; }
+
+  .wl-cta { padding-bottom: 72px; }
+  .wl-cta p { color: var(--soft); margin-top: 10px; }
+
+  @media (max-width: 900px) {
+    .wl-hero-grid, .wl-two { grid-template-columns: 1fr; gap: 28px; }
+    .wl-hero-art { order: -1; }
+    .wl-hero-art img { aspect-ratio: 16 / 10; border-radius: 2px 32px 2px 32px; }
+    .wl-strip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .wl-carousel { position: static; }
+    .wl-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .wl-audience, .wl-leaders { grid-template-columns: 1fr; }
+    .wl-quotes { columns: 1; }
+  }
+  @media (max-width: 560px) {
+    .wl-hero { padding: 28px 0 40px; }
+    .wl-lede { font-size: 18px; }
+    .wl-section { padding-top: 52px; }
+    .wl-cards, .wl-photo-grid { grid-template-columns: 1fr; }
+    .wl-photo-grid img { height: 240px; }
+    .wl-strip-grid strong { font-size: 22px; }
+  }
+</style>
