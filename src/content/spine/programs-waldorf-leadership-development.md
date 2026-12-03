@@ -74,7 +74,7 @@ The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, givin
 
 - Online sessions: Saturdays, 3:00–4:15 PM ET, starting May 8, 2027
 - In-person residency in Wilton, NH: Sunday, July 4 – Friday, July 9, 2027, with eurythmy by Susan Eggers and social color work with Nikki Shoneman
-- In-person residency (location to be announced): April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
+- In-person residency in Keene, NH: April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
 
 (Additional residency locations possible with a cohort of 15+)
 
@@ -94,7 +94,7 @@ The program includes workshops, guided exercises, case studies, mentoring, and p
 
 -  Online only: $1,250 
 
-Tuition for the 2027-28 cycle is still to be announced.
+Tuition for the 2027-28 cycle is $2,700 for the full program.
 
 **Group rates possible with three or more enrollments from the same school**
 
@@ -270,7 +270,7 @@ Tuition for 2026-27 cycle is:
 
 - $1,250 for Online Classes only.
 
-Tuition for the 2027-28 cycle is still to be announced.
+Tuition for the 2027-28 cycle is $2,700 for the full program.
 
 Tuition is discounted when paid in full at registration.
 
