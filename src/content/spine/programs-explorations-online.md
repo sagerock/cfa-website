@@ -47,7 +47,7 @@ Study anthroposophy, practice the arts, and grow alongside seekers from around t
 
 **Spring cohort** — opens **Saturday, March 20, 2027**, 12:00–2:00 p.m. Eastern, with a live keynote from Torin Finser. Recorded sessions open **April 1** and **May 1, 2027**.
 
-**Fall cohort** — opens **Saturday, August 28, 2027** with a live keynote. Recorded sessions open **September 1, 2027**. Live sessions run **September 18, 2027 to May 13, 2028**, 12:00–2:00 p.m. Eastern.
+**Fall cohort** — opens **Saturday, August 28, 2027** with a live keynote from Glen Williamson (the spring cohort gets the recording). Recorded sessions open **September 1, 2027**. Live sessions run **September 18, 2027 to May 13, 2028**, 12:00–2:00 p.m. Eastern.
 
 **Registration closes Friday, August 27, 2027** for both cohorts.
 
@@ -62,7 +62,7 @@ Live sessions meet 12:00–2:00 p.m. Eastern (9:00–11:00 a.m. Pacific) unless 
 **Keynotes**
 
 - **Sat, Mar 20, 2027** — Keynote: Faith, Love and Hope, with Torin Finser (live for the spring cohort, recorded for fall)
-- **Sat, Aug 28, 2027** — Keynote: Rudolf Steiner, with a special guest; Speech with Debbie Spitulnik (live for the fall cohort, recorded for spring)
+- **Sat, Aug 28, 2027** — Keynote: Rudolf Steiner, with Glen Williamson; Speech with Debbie Spitulnik (live for the fall cohort, recorded for spring)
 
 **Recorded sessions** (spring cohort / fall cohort)
 
@@ -105,9 +105,9 @@ Live sessions meet 12:00–2:00 p.m. Eastern (9:00–11:00 a.m. Pacific) unless 
 
 > **PREVIEW** — dates from Deborah’s 2027–28 schedule document. Her document gives “March 4” and “April 23” without a clear year; shown here as 2028.
 
-### Spring cohort keynote: Torin Finser
+### Cohort keynotes: Torin Finser and Glen Williamson
 
-The spring cohort opens on March 20, 2027 with a live keynote from Torin Finser on faith, love and hope. The fall cohort opens with a keynote from a different speaker (PREVIEW: name to come).
+The spring cohort opens on March 20, 2027 with a live keynote from Torin Finser on faith, love and hope. The fall cohort opens on August 28, 2027 with a live keynote from Glen Williamson on Rudolf Steiner. Each cohort receives the other cohort's keynote as a recording.
 
 ### What is anthroposophy?
 
