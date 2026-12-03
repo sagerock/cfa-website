@@ -911,7 +911,8 @@ async function createCustomerProfileFromTransaction(
   };
 }
 
-const ARB_PROFILE_RETRY_WAITS_MS = [5000, 10000, 15000];
+// 18 s at most in total, well inside the edge function request limit.
+const ARB_PROFILE_RETRY_WAITS_MS = [3000, 6000, 9000];
 
 async function createInstallmentSubscription(
   config: ReturnType<typeof registrationConfig>,
@@ -965,6 +966,17 @@ async function createInstallmentSubscription(
     await new Promise((resolve) => setTimeout(resolve, waitMs));
     payload = await authorizeApiRequest(config, request);
     message = gatewayMessage(payload);
+    if (message.code === "gateway_unreachable") {
+      // The retry may have reached Authorize.Net and created the subscription
+      // before the response was lost. Say so, so the office looks before
+      // building one by hand (two subscriptions would bill twice).
+      message = {
+        ...message,
+        description: "The gateway stopped answering during a retry; a subscription may already exist for this "
+          + "customer profile. Check Authorize.Net before creating one.",
+      };
+      break;
+    }
   }
   const subscriptionId = text(payload?.subscriptionId, 40);
   return {

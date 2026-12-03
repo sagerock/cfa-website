@@ -28,4 +28,7 @@ test('a name with markup is escaped in the HTML, and a missing name falls back',
   assert.ok(!email.html.includes('<b>Ann</b>'));
   const fallback = buildSignInEmail({ firstName: '', signInLink: link, requestUrl });
   assert.match(fallback.text, /^Dear colleague,/);
+  const spaces = buildSignInEmail({ firstName: '   ', signInLink: link, requestUrl });
+  assert.match(spaces.text, /^Dear colleague,/);
+  assert.match(email.text, /works once/);
 });

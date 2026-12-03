@@ -25,7 +25,7 @@ function escapeHtml(value) {
 }
 
 export function buildSignInEmail({ firstName, signInLink, requestUrl }) {
-  const name = firstName || 'colleague';
+  const name = String(firstName || '').trim() || 'colleague';
 
   const text = [
     `Dear ${name},`,
@@ -35,7 +35,7 @@ export function buildSignInEmail({ firstName, signInLink, requestUrl }) {
     '',
     signInLink,
     '',
-    'The link is personal to you and expires shortly. If it has expired,',
+    'The link is personal to you, works once and expires shortly. If it has expired,',
     `request a fresh one any time at ${requestUrl}`,
     '',
     "If you didn't request this, you can safely ignore this email.",
