@@ -1,5 +1,6 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { buildSignInEmail } from "../_shared/signInEmail.js";
 
 // Self-service sign-in links for the learning portal, CfA-branded and sent via
 // SendGrid so the shared project's Supabase Auth template (branded for other
@@ -54,23 +55,11 @@ async function sendSignInEmail(email: string, firstName: string, signInLink: str
   if (!key) return { ok: false, providerMessageId: null };
   const from = Deno.env.get("REGISTRATION_FROM")
     || "Center for Anthroposophy <no-reply@centerforanthroposophy.org>";
-  const emailText = [
-    `Dear ${firstName},`,
-    "",
-    "Here is your secure sign-in link for the Center for Anthroposophy",
-    "learning portal:",
-    "",
+  const message = buildSignInEmail({
+    firstName,
     signInLink,
-    "",
-    "The link is personal to you and expires shortly. If it has expired,",
-    `request a fresh one any time at ${productionOrigin}/learn/sign-in`,
-    "",
-    "If you didn't request this, you can safely ignore this email.",
-    "",
-    "Warmly,",
-    "Center for Anthroposophy",
-    "office@centerforanthroposophy.org",
-  ].join("\n");
+    requestUrl: `${productionOrigin}/learn/sign-in`,
+  });
   const response = await fetch("https://api.sendgrid.com/v3/mail/send", {
     method: "POST",
     headers: {
@@ -81,8 +70,12 @@ async function sendSignInEmail(email: string, firstName: string, signInLink: str
       personalizations: [{ to: [{ email }] }],
       from: parseFrom(from),
       reply_to: { email: "office@centerforanthroposophy.org", name: "Center for Anthroposophy" },
-      subject: "Your Center for Anthroposophy sign-in link",
-      content: [{ type: "text/plain", value: emailText }],
+      subject: message.subject,
+      // SendGrid requires text/plain before text/html.
+      content: [
+        { type: "text/plain", value: message.text },
+        { type: "text/html", value: message.html },
+      ],
       tracking_settings: { click_tracking: { enable: false, enable_text: false } },
     }),
   });
