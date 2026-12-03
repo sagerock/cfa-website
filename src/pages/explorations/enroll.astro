@@ -1,0 +1,298 @@
+---
+// TEMPORARY Explorations page (item #5677; Caitlin Rooney 2026-12-03). Rebuilt from Deborah Dornemann's page at
+// explorations.centerforanthroposophy.org/enroll: her wording, structure, faculty, testimonials, bio and garden photo,
+// updated with the 2027 content from the explorations-2027-preview branch (cohorts, key dates, schedule, tuition,
+// keynotes) and linked to the Learn registration pages. Unlisted, noindex (site default). Nothing goes live until
+// Deborah says yes.
+import Base from '../../layouts/Base.astro';
+
+const img = '/images/explorations-temp';
+const reg = {
+  spring: '/register/explorations-2027/?cohort=spring',
+  fall: '/register/explorations-2027/?cohort=fall',
+  spanish: '/register/filosofia-de-la-libertad-2027/',
+};
+
+const included = [
+  ['Study of Anthroposophy', 'Explore the foundational works of Rudolf Steiner through guided readings, discussion, and reflection with experienced mentors.'],
+  ['Artistic Practice', 'Experience eurythmy, painting, drawing, music, and speech arts. No prior artistic background needed.'],
+  ['Cohort Community', 'Join a close-knit group of fellow seekers. Build lasting connections across continents through shared study.'],
+  ['30 Live Sessions', 'Gatherings on Zoom on set weekend dates, plus recorded sessions you watch on your own time. Sessions are recorded so you never miss a moment.'],
+  ['100% Online', 'Participate from anywhere in the world. Students join from the US, Europe, South America, Australia, and beyond.'],
+  ['Certificate Option', 'Earn a certificate of completion from the Center for Anthroposophy, the prerequisite for Waldorf teacher training.'],
+];
+
+const testimonials = [
+  ['The Explorations course is such a blessing. I had been searching for a community of people who share my interest in Anthroposophy, and I found it here. The arts, the study, the conversations — it all comes together in a way that feels deeply nourishing.', 'Anaya', 'Explorations Graduate, 2025'],
+  ["I came in as a curious parent and left feeling like I'd discovered my calling. The faculty are extraordinary — they don't just teach, they create a space where real transformation can happen. I'm now pursuing Waldorf teacher certification.", 'Sarah M.', 'Explorations Graduate, 2024'],
+  ['Joining from New Zealand, I was worried about the time difference. But the recorded sessions and the genuine warmth of the community made it work beautifully. This program changed the way I see education and my own inner life.', 'Rebecca T.', 'Explorations Graduate, 2025'],
+  ["After 20 years in conventional education, Explorations showed me there's another way. The calm and strength I've found through the artistic practice and Steiner's work has transformed my classroom and my life.", 'James K.', 'Teacher, Explorations Graduate 2024'],
+];
+
+const faculty = [
+  ['Deborah Dornemann', 'Program Director · Meditative Practices & Self-Development', 'Deborah-Dornemann-portrait.png'],
+  ['Kim John Payne', 'Social & Emotional Needs of Children', 'Payne.jpg'],
+  ['Leonore Russell', 'Eurythmy', 'leonore-russell.webp'],
+  ["Colleen O'Connor", 'Phenomenology · Study & Visual Arts', 'Colleen-OConner.png'],
+  ['Alison Henry', 'Overview of the Waldorf Grades Curriculum', 'alison-henry.webp'],
+  ['Eduardo Yi', 'Practical Thinking', 'Eduardo-Yi.png'],
+  ['David Barham', 'Parents & Community in a Waldorf School', 'david-barham.webp'],
+  ['Karen Atkinson', 'Innovation Through Anthroposophical Initiatives', 'Karen.Atkinson-200.jpg'],
+  ['Heather Scott', 'Healing the Hurt', 'Heather-Scott.jpg'],
+  ['Debbie Spitulnik', 'Speech', 'debbie-spitulnik.webp'],
+  ["Meg O'Dell", 'Singing', 'meg-odell.webp'],
+  ['Magnolia Rios', 'Artistic Practice', 'Magnolia-Rios.webp'],
+  ['Nikki Shoneman', 'Pastel Drawing', 'Nikki-Shoneman-portrait.webp'],
+];
+
+// From the 2027–28 schedule on the explorations-2027-preview branch (Deborah's schedule document).
+const keynotes = [
+  ['Sat, Mar 20, 2027', 'Keynote: Faith, Love and Hope, with Torin Finser (live for the spring cohort, recorded for fall)'],
+  ['Sat, Aug 28, 2027', 'Keynote: Rudolf Steiner, with Glen Williamson; Speech with Debbie Spitulnik (live for the fall cohort, recorded for spring)'],
+];
+const recorded = [
+  'Meditative Practices and Self-Development (2 sessions), with Deborah Dornemann — opens April 1, 2027 / September 1, 2027',
+  'Art: Form Drawing and Pastel Drawing (3 sessions), with Nikki Shoneman — opens April 1, 2027 / September 1, 2027',
+  'Sleeping and Breathing (1 session), with Douglas Gerwin — opens May 1, 2027 / September 1, 2027',
+];
+const sessions2027 = [
+  ['Sat, Sep 18', '', 'Meeting the Social and Emotional Needs of Children Today, with Kim John Payne; Eurythmy with Leonore Russell'],
+  ['Sun, Sep 19', 'live and recorded', 'Meeting the Social and Emotional Needs of Children Today, with Kim John Payne (recorded); Eurythmy with Leonore Russell (live, 12:00–1:00 p.m.)'],
+  ['Sat, Sep 25', 'live and recorded', 'Meeting the Social and Emotional Needs of Children Today, with Kim John Payne (recorded); Eurythmy with Leonore Russell (live, 12:00–1:00 p.m.)'],
+  ['Sun, Sep 26', '', 'Meeting the Social and Emotional Needs of Children Today, with Kim John Payne; Eurythmy with Leonore Russell'],
+  ['Sat, Oct 16', '', 'Phenomenology: Learning to See with Beginner’s Eyes, Study and Visual Arts, with Colleen O’Connors'],
+  ['Sun, Oct 17', '', 'Phenomenology: Learning to See with Beginner’s Eyes, Study and Visual Arts, with Colleen O’Connors'],
+  ['Sat, Oct 23', '', 'Phenomenology: Learning to See with Beginner’s Eyes, Study and Visual Arts, with Colleen O’Connors'],
+  ['Sat, Nov 6', '', 'Healing the Hurt: Learning to Support Each Other, with Heather Scott; Singing with Meg O’Dell'],
+  ['Sun, Nov 7', 'recorded', 'Healing the Hurt: Learning to Support Each Other, with Heather Scott; Singing with Meg O’Dell'],
+  ['Sat, Nov 13', '', 'Healing the Hurt: Learning to Support Each Other, with Heather Scott; Singing with Meg O’Dell'],
+  ['Sat, Dec 4', '', 'Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik'],
+  ['Sun, Dec 5', '', 'Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik'],
+  ['Sat, Dec 11', '', 'Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik'],
+  ['Sun, Dec 12', '', 'Temperaments and Learning Styles, with Gleice da Silva; Speech with Debbie Spitulnik'],
+];
+const sessions2028 = [
+  ['Sat, Jan 22', '', 'Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell'],
+  ['Sun, Jan 23', '', 'Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell'],
+  ['Sat, Jan 29', '', 'Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell'],
+  ['Sun, Jan 30', '', 'Overview of the Waldorf Grades Curriculum: A Renewed Pedagogy for Our Time, with a Guest Teacher; Singing with Meg O’Dell'],
+  ['Sat, Feb 5', '', 'Innovation Through Anthroposophical Initiatives, with Karen Atkinson; Pastel Drawing with Nikki Shoneman'],
+  ['Sun, Feb 6', 'recorded', 'Innovation Through Anthroposophical Initiatives, with Karen Atkinson; Pastel Drawing with Nikki Shoneman'],
+  ['Sat, Mar 4', '', 'Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell'],
+  ['Sat, Mar 11', '', 'Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell'],
+  ['Sat, Mar 25', '', 'Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell'],
+  ['Sat, Apr 1', '', 'Practical Thinking, with Eduardo Yi; Eurythmy with Leonore Russell'],
+  ['Sat, Apr 22', '', 'Parents and Community in a Waldorf School, with a Guest Teacher; Pastel Drawing with Nikki Shoneman'],
+  ['Sun, Apr 23', 'recorded', 'Parents and Community in a Waldorf School, with a Guest Teacher; Pastel Drawing with Nikki Shoneman'],
+  ['Sat, May 13', '', 'Personal and Professional Development, with Deborah Dornemann; Speech with Debbie Spitulnik'],
+];
+
+const cancellation = 'You may cancel your registration up to 15 days prior to the beginning of the program and receive a full refund. To withdraw from the program while in session, please email deborah@centerforanthroposophy.org. Once your request is granted your payment plan will be cancelled and the remaining tuition balance credited to your account. A $75 cancellation fee will apply.';
+
+const faqs = [
+  ['Do I need any prior experience with Anthroposophy or Waldorf education?', 'Not at all. Explorations is designed for beginners and those early in their journey. We welcome anyone with genuine curiosity and a desire to grow.'],
+  ['What does a typical weekend session look like?', 'Each session includes a mix of lecture, group discussion, and artistic practice (eurythmy, painting, drawing, music, or speech). Sessions run 12:00–2:00 PM ET on Zoom, with breaks built in.'],
+  ['Spring or fall: which cohort should I choose?', 'Both cohorts end in May. The spring cohort opens March 20, 2027 and the fall cohort opens August 28, 2027. Registration for both closes Friday, August 27, 2027. If you join the spring cohort after it has begun, you catch up through the recordings.'],
+  ['What if I miss a session?', 'Explorations requires 80% live attendance to receive your certificate of completion, so you may miss up to 6 of the 30 live sessions. Sessions are recorded so you can revisit material you\'ve covered, but recordings don\'t substitute for live participation. Watching the recordings alone earns a Certificate of Participation.'],
+  ['I live outside the US. Can I still participate?', 'Absolutely. We have students from New Zealand, Australia, Europe, South America, and across the globe. Sessions are scheduled to accommodate multiple time zones.'],
+  ['Is this a teacher certification program?', "Explorations is Foundation Studies, the prerequisite for Waldorf teacher training rather than a teacher certification in itself. You'll earn a certificate of completion, and graduates go on to a range of Center for Anthroposophy programs including WHiSTEP, Building Bridges, Kairos Institute, and Waldorf Leadership Development."],
+  ['What is your cancellation and refund policy?', cancellation],
+];
+---
+
+<Base title="Explorations Online | Center for Anthroposophy" description="Explorations Online: study Anthroposophy, practice the arts, and grow alongside seekers from around the world." portalLabel={null} minimal noindex>
+  <div class="xp">
+    <p class="preview-bar">Preview for Deborah's review. This page is not live and is not linked from the site.</p>
+
+    <section class="hero">
+      <img src={`${img}/hidden-archway.webp`} alt="A hidden stone archway opening onto a forest path" class="hero-img" />
+      <div class="hero-text">
+        <p class="eyebrow">✦ Spring and Fall 2027 registration now open</p>
+        <h1>A Journey Into Waldorf Education and the Life of Spirit</h1>
+        <p class="lede">Study Anthroposophy, practice the arts, and grow alongside seekers from around the world. Live and recorded sessions. Entirely online. Guided by master teachers.</p>
+        <p class="sub">Guiding educators worldwide online since 2020</p>
+        <div class="ctas">
+          <a class="btn" href={reg.spring}>Register for Spring 2027</a>
+          <a class="btn" href={reg.fall}>Register for Fall 2027</a>
+          <a class="btn ghost" href="#about">Learn more about the program ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap narrow">
+      <h2>Hear from Program Director Deborah Dornemann</h2>
+      <p>Learn why Explorations is the best place to begin your journey into Anthroposophy and Waldorf education.</p>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lGb07Xfju_s?rel=0" title="Deborah Dornemann introduces Explorations" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    </section>
+
+    <section class="stats wrap">
+      <div><strong>13</strong><span>Faculty Members</span></div>
+      <div><strong>30</strong><span>Live Sessions</span></div>
+      <div><strong>2</strong><span>Cohorts: Spring or Fall</span></div>
+      <div><strong>100%</strong><span>Online via Zoom</span></div>
+    </section>
+
+    <section class="wrap narrow" id="about">
+      <p class="eyebrow">The Path Forward</p>
+      <h2>You feel the pull toward something deeper. We built the bridge.</h2>
+      <p>Maybe you discovered Waldorf education through your children's school. Maybe you've read Steiner and want to go further. Maybe you're a teacher searching for a more human-centered approach to education.</p>
+      <p>Explorations Online is an immersion into Anthroposophy, the arts, and self-development. You'll join a cohort of seekers from around the world for 30 live sessions on Zoom (12–2 PM ET), plus recorded sessions you watch on your own time, guided by experienced Waldorf educators. The spring cohort opens March 20, 2027 and the fall cohort opens August 28, 2027.</p>
+      <p><em>No prior experience required. Just a genuine desire to grow.</em></p>
+    </section>
+
+    <section class="wrap">
+      <p class="eyebrow center">What's Included</p>
+      <h2 class="center">Everything in Your Explorations Journey</h2>
+      <div class="cards">
+        {included.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}
+      </div>
+    </section>
+
+    <section class="wrap narrow" id="key-dates">
+      <p class="eyebrow">Key dates</p>
+      <h2>Two cohorts in 2027</h2>
+      <div class="callout">
+        <p><strong>Spring cohort</strong>: opens <strong>Saturday, March 20, 2027</strong>, 12:00–2:00 p.m. Eastern, with a live keynote from Torin Finser. Recorded sessions open <strong>April 1</strong> and <strong>May 1, 2027</strong>.</p>
+        <p><strong>Fall cohort</strong>: opens <strong>Saturday, August 28, 2027</strong> with a live keynote from Glen Williamson (the spring cohort gets the recording). Recorded sessions open <strong>September 1, 2027</strong>. Live sessions run <strong>September 18, 2027 to May 13, 2028</strong>, 12:00–2:00 p.m. Eastern.</p>
+        <p><strong>Registration closes Friday, August 27, 2027</strong> for both cohorts. Every cohort ends in May.</p>
+      </div>
+      <h3>Cohort keynotes: Torin Finser and Glen Williamson</h3>
+      <p>The spring cohort opens on March 20, 2027 with a live keynote from Torin Finser on faith, love and hope. The fall cohort opens on August 28, 2027 with a live keynote from Glen Williamson on Rudolf Steiner. Each cohort receives the other cohort's keynote as a recording.</p>
+    </section>
+
+    <section class="wrap">
+      <p class="eyebrow center">Student Stories</p>
+      <h2 class="center">Hear From Those Who've Walked This Path</h2>
+      <div class="quotes">
+        {testimonials.map(([q, n, r]) => <blockquote><p>“{q}”</p><footer><strong>{n}</strong><br />{r}</footer></blockquote>)}
+      </div>
+    </section>
+
+    <section class="wrap narrow bio">
+      <img src={`${img}/Deborah-Dornemann-portrait.png`} alt="Deborah Dornemann" />
+      <div>
+        <p class="eyebrow">Your Guide</p>
+        <h2>Three Decades in Waldorf Education</h2>
+        <p><strong>Deborah Dornemann</strong>, Director of Explorations</p>
+        <p>Deborah was first introduced to the works of Rudolf Steiner as a teenager. Since then, Anthroposophy has been an important part of her spiritual path. She has been in Waldorf Education for over three decades.</p>
+        <p>She has taught Early Childhood through High School in Waldorf schools in Minnesota, New Hampshire, North Carolina, and online. Deborah also has many years of experience in school leadership as a consultant, mentor, facilitator, administrator, pedagogical director, and faculty chair.</p>
+        <p>Deborah holds a master's degree in Waldorf Education from Antioch New England Graduate School. Her undergraduate major was Art and Anthropology.</p>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="center">Our Faculty</h2>
+      <div class="faculty">
+        {faculty.map(([n, r, f]) => <div class="person"><img src={`${img}/${f}`} alt={n} loading="lazy" /><strong>{n}</strong><span>{r}</span></div>)}
+      </div>
+      <p class="center small">Keynote speakers: Torin Finser (spring) and Glen Williamson (fall).</p>
+    </section>
+
+    <section class="wrap narrow" id="schedule">
+      <p class="eyebrow">✦ Schedule</p>
+      <h2>2027–28 Program Dates</h2>
+      <p>30 live sessions on Zoom, 12:00–2:00 PM ET / 9:00–11:00 AM PT unless noted. Dates marked <em>recorded</em> are recorded sessions, not live.</p>
+      <h3>Keynotes</h3>
+      <ul class="sched">{keynotes.map(([d, t]) => <li><strong>{d}</strong>: {t}</li>)}</ul>
+      <h3>Recorded sessions <span class="small">(spring cohort / fall cohort)</span></h3>
+      <ul class="sched">{recorded.map((t) => <li>{t}</li>)}</ul>
+      <h3>2027</h3>
+      <ul class="sched">{sessions2027.map(([d, m, t]) => <li><strong>{d}</strong>{m && <em> ({m})</em>}: {t}</li>)}</ul>
+      <h3>2028</h3>
+      <ul class="sched">{sessions2028.map(([d, m, t]) => <li><strong>{d}</strong>{m && <em> ({m})</em>}: {t}</li>)}</ul>
+    </section>
+
+    <section class="wrap narrow" id="register">
+      <p class="eyebrow">Investment</p>
+      <h2>Enroll in Explorations Online</h2>
+      <p>Choose the spring or the fall 2027 cohort. Live sessions meet 12–2 PM ET / 9–11 AM PT.</p>
+      <div class="price">
+        <div><strong>$975</strong><span>Paid in full · all 30 live sessions + recordings</span></div>
+        <div><strong>$115<small>/month</small></strong><span>10 monthly payments</span></div>
+      </div>
+      <ul class="incl">
+        <li>30 live sessions on Zoom</li><li>All session recordings</li><li>Artistic practice materials</li>
+        <li>Cohort community access</li><li>Certificate of completion</li><li>Master teacher mentorship</li>
+      </ul>
+      <p>Credit card payments carry a 3% surcharge. Paying by Zelle, ACH or a mailed paper check avoids it. Make checks payable to the Center for Anthroposophy and mail them to 29 N. Lincoln St., Keene, NH 03431.</p>
+      <p>Scholarships may be available. To ask for financial aid, use the financial aid request on the registration page; Deborah and Milan review each request.</p>
+      <div class="regcards">
+        <a class="regcard" href={reg.spring}><strong>Explorations Spring 2027</strong><span>Opens March 20, 2027</span></a>
+        <a class="regcard" href={reg.fall}><strong>Explorations Fall 2027</strong><span>Opens August 28, 2027</span></a>
+        <a class="regcard" href={reg.spanish} lang="es"><strong>Explorations en español</strong><span>La Filosofía de la Libertad, con Eduardo Yi</span></a>
+      </div>
+      <p class="small">Questions? Email <a href="mailto:deborah@centerforanthroposophy.org">deborah@centerforanthroposophy.org</a></p>
+      <h3>Cancellations and Refunds</h3>
+      <p>{cancellation}</p>
+    </section>
+
+    <section class="wrap narrow">
+      <h2>Frequently Asked Questions</h2>
+      {faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+
+    <section class="wrap narrow closing">
+      <img src={`${img}/stone-bridge.webp`} alt="A stone bridge arching over a still forest stream" />
+      <h2>Your Journey Into Waldorf Education Starts Here</h2>
+      <p>Registration is open for the spring and fall 2027 cohorts.</p>
+      <div class="ctas center">
+        <a class="btn" href={reg.spring}>Register for Spring 2027</a>
+        <a class="btn" href={reg.fall}>Register for Fall 2027</a>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .xp { padding-bottom: 72px; }
+  .wrap.narrow { max-width: 760px; }
+  section { margin: 56px auto; }
+  .preview-bar { margin: 0; padding: 10px 16px; text-align: center; font-family: var(--sans); font-size: 14px; background: var(--gold); color: #fff; }
+  .hero { position: relative; margin: 0; min-height: 520px; display: flex; align-items: flex-end; }
+  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-text { position: relative; max-width: 820px; margin: 0 auto; padding: 48px 24px; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,.1)); }
+  .hero-text { z-index: 1; }
+  .hero h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin: 8px 0 16px; }
+  .hero .lede { font-size: 19px; }
+  .hero .sub { font-family: var(--sans); font-size: 14px; opacity: .9; }
+  .eyebrow { font-family: var(--sans); font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); }
+  .hero .eyebrow { color: #f3dca0; }
+  .center { text-align: center; }
+  .small { font-size: 14px; color: var(--soft); }
+  .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .ctas.center { justify-content: center; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 4px; background: var(--green); color: #fff; text-decoration: none; font-family: var(--sans); font-weight: 600; text-shadow: none; }
+  .btn.ghost { background: rgba(255,255,255,.15); border: 1px solid #fff; }
+  .video { position: relative; aspect-ratio: 16/9; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 6px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; text-align: center; font-family: var(--sans); }
+  .stats strong { display: block; font-family: var(--serif); font-size: 40px; color: var(--green); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { padding: 20px; background: var(--raised); border: 1px solid var(--line); border-radius: 6px; }
+  .card h3 { margin-top: 0; }
+  .callout { padding: 18px 22px; background: var(--raised); border-left: 4px solid var(--gold); border-radius: 4px; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  blockquote { margin: 0; padding: 20px; background: var(--raised); border-radius: 6px; font-style: italic; }
+  blockquote footer { font-style: normal; font-family: var(--sans); font-size: 14px; color: var(--soft); }
+  .bio { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: start; }
+  .bio img { width: 200px; border-radius: 6px; }
+  @media (max-width: 640px) { .bio { grid-template-columns: 1fr; } }
+  .faculty { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px; text-align: center; font-family: var(--sans); }
+  .person img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; display: block; margin: 0 auto 8px; }
+  .person strong { display: block; }
+  .person span { font-size: 13px; color: var(--soft); }
+  .sched { line-height: 1.6; padding-left: 20px; }
+  .price { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
+  .price div { padding: 20px; border: 1px solid var(--line); border-radius: 6px; background: var(--raised); text-align: center; }
+  .price strong { display: block; font-size: 36px; color: var(--green); }
+  .price span { font-family: var(--sans); font-size: 14px; color: var(--soft); }
+  .incl { columns: 2; font-family: var(--sans); font-size: 15px; }
+  .regcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 24px 0; }
+  .regcard { display: block; padding: 18px; border: 2px solid var(--green); border-radius: 6px; text-decoration: none; color: var(--ink); }
+  .regcard strong { display: block; color: var(--green); }
+  .regcard span { font-family: var(--sans); font-size: 14px; color: var(--soft); }
+  details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  .closing img { width: 100%; max-height: 360px; object-fit: cover; border-radius: 6px; }
+</style>
