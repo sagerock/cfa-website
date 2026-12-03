@@ -911,3 +911,14 @@ The plan's description gives no dollar figure because discounts (CANADA20, coupo
   in the receipt details. At 20 the page shows a waitlist note (office@) once the offers are inactive.
 - Two-payment receipts no longer print the one remaining date twice ("y cada mes hasta" the same day):
   `residencyEmail.js` and `email.ts` add the final date only when more than one payment remains.
+
+## 2026-12-03 — Payment plans: retry ARB creation on E00040 only
+Every installment plan sold from 2026-10-29 to 2026-12-03 failed at checkout with
+E00040 "The record cannot be found": `cfa-register` called ARBCreateSubscription the
+instant `createCustomerProfileFromTransaction` returned, before Authorize.Net made the
+new profile visible. Milan built those subscriptions by hand. Decision: retry after 3, 6 and 9 s, and only on E00040, because that code
+means nothing was created, so a retry can't make a second subscription. A call that gets no
+answer may still have created the subscription, so the office alert then says to look
+in Authorize.Net before building one (two would bill the participant twice). The
+alert subject now names the program instead of always "Starlight". Watch the first
+real plan sale after this.

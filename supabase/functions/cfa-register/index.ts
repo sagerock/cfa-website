@@ -911,8 +911,12 @@ async function createCustomerProfileFromTransaction(
   };
 }
 
-// 18 s at most in total, well inside the edge function request limit.
+// 18 s of waits on top of the extra ARB calls; each call is as unbounded as
+// every other gateway call here (no per-call timeout, so a slow success is
+// still recorded as a success).
 const ARB_PROFILE_RETRY_WAITS_MS = [3000, 6000, 9000];
+const ARB_MAYBE_CREATED = "The gateway stopped answering; a subscription may already exist for this "
+  + "customer profile. Check Authorize.Net before creating one.";
 
 async function createInstallmentSubscription(
   config: ReturnType<typeof registrationConfig>,
@@ -960,6 +964,7 @@ async function createInstallmentSubscription(
   };
   let payload = await authorizeApiRequest(config, request);
   let message = gatewayMessage(payload);
+  if (message.code === "gateway_unreachable") message = { ...message, description: ARB_MAYBE_CREATED };
   for (const waitMs of ARB_PROFILE_RETRY_WAITS_MS) {
     if (message.ok || message.code !== "E00040") break;
     console.warn("arb_profile_not_ready_retrying", JSON.stringify({ ref_id: input.refId, wait_ms: waitMs }));
@@ -967,14 +972,10 @@ async function createInstallmentSubscription(
     payload = await authorizeApiRequest(config, request);
     message = gatewayMessage(payload);
     if (message.code === "gateway_unreachable") {
-      // The retry may have reached Authorize.Net and created the subscription
+      // The call may have reached Authorize.Net and created the subscription
       // before the response was lost. Say so, so the office looks before
       // building one by hand (two subscriptions would bill twice).
-      message = {
-        ...message,
-        description: "The gateway stopped answering during a retry; a subscription may already exist for this "
-          + "customer profile. Check Authorize.Net before creating one.",
-      };
+      message = { ...message, description: ARB_MAYBE_CREATED };
       break;
     }
   }
@@ -2291,19 +2292,24 @@ Deno.serve(async (request: Request) => {
       }));
     }
     if (!subscription.ok && !testAuthorized) {
+      const maybeCreated = subscription.message.code === "gateway_unreachable" && Boolean(plan?.customerProfileId);
       await sendOpsAlert(
-        "Starlight payment plan needs a schedule",
+        `${programDefinition.chargeDescription} payment plan needs a schedule`,
         [
           `Registration ${registrationId} paid installment 1 (${formatMoney(firstInstallmentCents)}, transaction ${transactionId})`,
           `but the recurring schedule for the remaining ${installmentCount - 1} payments of ${formatMoney(installmentCents)}`,
-          "was not created.",
+          maybeCreated
+            ? "may or may not have been created: the gateway stopped answering. FIRST look in Authorize.Net for a subscription on the profile below."
+            : "was not created.",
           "",
           `Gateway message: ${subscription.message.code} ${subscription.message.description}`.trim(),
           plan?.customerProfileId
             ? `Customer profile: ${plan.customerProfileId} / payment profile ${plan.paymentProfileId}`
             : "No customer profile was created; build one from the transaction in the merchant interface.",
           "",
-          `Create the ARB subscription from that profile, starting ${nextChargeOn}, then record its id on`,
+          maybeCreated
+            ? `If none exists, create the ARB subscription from that profile, starting ${nextChargeOn}, then record its id on`
+            : `Create the ARB subscription from that profile, starting ${nextChargeOn}, then record its id on`,
           "registration_payment_plans and run cfa-plan-sync.",
         ].join("\n"),
       );
