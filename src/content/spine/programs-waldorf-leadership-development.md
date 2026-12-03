@@ -24,6 +24,10 @@ Click Here for Program Details
 
 September 18, 19, 20, 2026: 8:30 am – 5pm daily
 
+**Second residency dates:**
+
+September 17–19, 2027, at Yuba River Charter School, required for everyone who attended the 2026 Yuba residency
+
 **Virtual sessions dates and times:**
 
 Starts May 9, 2026: 12- 1:15 pm Pacific Time
@@ -67,7 +71,6 @@ The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, givin
 
 - Online sessions: Saturdays, 3:00–4:15 PM ET, starting May 8, 2027
 - In-person residency in Wilton, NH: Sunday, July 4 – Friday, July 9, 2027, with eurythmy by Susan Eggers and social color work with Nikki Shoneman
-- Second residency at Yuba Community School, CA: September 17–19, 2027
 - In-person residency (location to be announced): April 21–24, 2028, with eurythmy by Susan Eggers and clay with Nikki Shoneman
 
 (Additional residency locations possible with a cohort of 15+)
