@@ -931,3 +931,8 @@ the page and `programs/[slug].astro` skips that slug. The spine `.md` stays as t
 copy (marked not rendered). Rollback: delete the new page and the one-line exclusion, or
 git revert. Open gap: the doorbell's WLD edit scope still names the spine `.md`; moving it is
 a direct-session change with Sage (doorbell edits never come from email).
+
+**2026-12-03 — gap closed.** Sage answered on his Today page ("yes, move Karen WLD doorbell scope
+to the new page file, then ship the redesign"; Jax item #5700). Karen's live `sender_scopes` entry in
+Ask's cfa-site@ config and this roster now name `src/pages/programs/waldorf-leadership-development.astro`
+in place of the spine `.md`. Only her entry changed. This was Sage's own answer, not an email request.

@@ -26,7 +26,7 @@
       "name": "Karen Atkinson — Mentor Training + Leadership Development director",
       "scope": [
         "src/content/spine/programs-mentor-training.md",
-        "src/content/spine/programs-waldorf-leadership-development.md"
+        "src/pages/programs/waldorf-leadership-development.astro"
       ]
     },
     "deborah@centerforanthroposophy.org": {
