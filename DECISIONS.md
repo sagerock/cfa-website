@@ -936,3 +936,6 @@ a direct-session change with Sage (doorbell edits never come from email).
 to the new page file, then ship the redesign"; Jax item #5700). Karen's live `sender_scopes` entry in
 Ask's cfa-site@ config and this roster now name `src/pages/programs/waldorf-leadership-development.astro`
 in place of the spine `.md`. Only her entry changed. This was Sage's own answer, not an email request.
+Karen's scope is now a full `.astro` page (build-time frontmatter and a client script), the same kind
+of grant she and Elsy already hold for `src/pages/mentor-training.astro`; Sage's answer named the new
+page file. If WLD copy later moves into a data file, narrow her scope to that file.
