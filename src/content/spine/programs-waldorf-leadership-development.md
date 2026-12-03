@@ -26,7 +26,7 @@ September 18, 19, 20, 2026: 8:30 am – 5pm daily
 
 **Second residency dates:**
 
-September 17–19, 2027, at Yuba River Charter School, required for everyone who attended the 2026 Yuba residency
+September 17–19, 2027, at Yuba River Charter School, for 2026 Yuba participants in the full program (the residency-only option above covers the first residency)
 
 **Virtual sessions dates and times:**
 
