@@ -911,6 +911,8 @@ async function createCustomerProfileFromTransaction(
   };
 }
 
+const ARB_PROFILE_RETRY_WAITS_MS = [5000, 10000, 15000];
+
 async function createInstallmentSubscription(
   config: ReturnType<typeof registrationConfig>,
   input: {
@@ -925,7 +927,12 @@ async function createInstallmentSubscription(
     name: string;
   },
 ) {
-  const payload = await authorizeApiRequest(config, {
+  // A customer profile built from a transaction can take a few seconds to be
+  // visible to ARB; until then ARBCreateSubscription answers E00040 "The
+  // record cannot be found". Every plan sold from 2026-10-29 to 2026-12-03 hit
+  // this and Milan built the subscriptions by hand. E00040 means nothing was
+  // created, so retrying on that code alone can never make a duplicate.
+  const request = {
     ARBCreateSubscriptionRequest: {
       merchantAuthentication: {
         name: config.apiLoginId,
@@ -949,8 +956,16 @@ async function createInstallmentSubscription(
         },
       },
     },
-  });
-  const message = gatewayMessage(payload);
+  };
+  let payload = await authorizeApiRequest(config, request);
+  let message = gatewayMessage(payload);
+  for (const waitMs of ARB_PROFILE_RETRY_WAITS_MS) {
+    if (message.ok || message.code !== "E00040") break;
+    console.warn("arb_profile_not_ready_retrying", JSON.stringify({ ref_id: input.refId, wait_ms: waitMs }));
+    await new Promise((resolve) => setTimeout(resolve, waitMs));
+    payload = await authorizeApiRequest(config, request);
+    message = gatewayMessage(payload);
+  }
   const subscriptionId = text(payload?.subscriptionId, 40);
   return {
     ok: message.ok && Boolean(subscriptionId),
