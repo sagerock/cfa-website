@@ -267,6 +267,8 @@ Tuition for 2026-27 cycle is:
 
 - $1,250 for Online Classes only.
 
+Tuition for the 2027-28 cycle is still to be announced.
+
 Tuition is discounted when paid in full at registration.
 
 For schools interested in sending a delegation of 3 or more participants, please contact us for a discount.
