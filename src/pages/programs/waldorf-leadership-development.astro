@@ -152,7 +152,7 @@ const testimonials = [
       <div class="wl-track" data-carousel-track tabindex="0" role="region" aria-roledescription="carousel" aria-label="Photos from the 2026 Yuba River residency">
         {yuba.map((p, i) => (
           <figure class="wl-slide" aria-label={`Photo ${i + 1} of ${yuba.length}`}>
-            <img src={p.src} alt={p.alt} width={p.w} height={p.h} loading={i === 0 ? undefined : "lazy"} decoding="async" />
+            <img src={p.src} alt={p.alt} width={p.w} height={p.h} decoding="async" />
           </figure>
         ))}
       </div>

@@ -26,7 +26,8 @@
       "name": "Karen Atkinson — Mentor Training + Leadership Development director",
       "scope": [
         "src/content/spine/programs-mentor-training.md",
-        "src/pages/programs/waldorf-leadership-development.astro"
+        "src/pages/programs/waldorf-leadership-development.astro",
+        "src/pages/mentor-training.astro"
       ]
     },
     "deborah@centerforanthroposophy.org": {
@@ -46,7 +47,7 @@
     "elsy@centerforanthroposophy.org": {
       "enabled": true,
       "name": "Elsy Ayoub — Center & Periphery content, direct publish",
-      "scope": ["src/content/posts/**"]
+      "scope": ["src/content/posts/**", "src/pages/mentor-training.astro"]
     }
   }
 }
