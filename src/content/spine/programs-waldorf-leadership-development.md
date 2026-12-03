@@ -94,7 +94,7 @@ The program includes workshops, guided exercises, case studies, mentoring, and p
 
 -  Online only: $1,250 
 
-Tuition for the 2027-28 cycle is $2,700 for the full program.
+Tuition for the 2027-28 cycle is $2,700 for the full program; online-only tuition is still to be announced.
 
 **Group rates possible with three or more enrollments from the same school**
 
@@ -270,7 +270,7 @@ Tuition for 2026-27 cycle is:
 
 - $1,250 for Online Classes only.
 
-Tuition for the 2027-28 cycle is $2,700 for the full program.
+Tuition for the 2027-28 cycle is $2,700 for the full program; online-only tuition is still to be announced.
 
 Tuition is discounted when paid in full at registration.
 
