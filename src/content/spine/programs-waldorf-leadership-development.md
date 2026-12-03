@@ -75,15 +75,13 @@ The 2027-28 cohort begins May 8, 2027. Registration opens January 4, 2027, givin
 
 (Additional residency locations possible with a cohort of 15+)
 
-**Please select your preferred location at registration.**
-
 [ Download the 2027-28 schedule](/files/wlcd-2027-28-program-schedule.pdf)
 
 ## Spring 2027 Residency (2026-27 cohort)
 
 - Gathering Waters Charter School in Keene, NH: Friday, April 23 – Monday, April 26, 2027, with Susan Eggers
 
-### What you'll experience
+## What you'll experience
 
 The program includes workshops, guided exercises, case studies, mentoring, and presentations in areas such as group dynamics, role clarity, communication, conflict resolution, navigating change efforts, strategic vs. tactical decision making, community development, and collaborative leadership among other topics brought by a stellar line-up of guest presenters.
 
@@ -92,6 +90,8 @@ The program includes workshops, guided exercises, case studies, mentoring, and p
 -  Full program: $2,650
 
 -  Online only: $1,250 
+
+Tuition for the 2027-28 cycle is still to be announced.
 
 **Group rates possible with three or more enrollments from the same school**
 
