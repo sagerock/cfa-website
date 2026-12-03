@@ -94,7 +94,7 @@ The program includes workshops, guided exercises, case studies, mentoring, and p
 
 -  Online only: $1,250 
 
-Tuition for the 2027-28 cycle is $2,700 for the full program, $1,250 for online only, and $850 for residency only. A 20% group discount applies for 3 or more from the same school.
+Tuition for the 2027-28 cycle is $2,700 for the full program, $1,250 for online only, with a 20% group discount for 3 or more from the same school.
 
 **Group rates possible with three or more enrollments from the same school**
 
@@ -270,11 +270,11 @@ Tuition for 2026-27 cycle is:
 
 - $1,250 for Online Classes only.
 
-Tuition for the 2027-28 cycle is $2,700 for the full program, $1,250 for online only, and $850 for residency only. A 20% group discount applies for 3 or more from the same school.
+Tuition for the 2027-28 cycle is $2,700 for the full program, $1,250 for online only, with a 20% group discount for 3 or more from the same school.
 
 Tuition is discounted when paid in full at registration.
 
-Schools sending a delegation of 3 or more participants receive a 20% group discount; please contact us to arrange it.
+For schools interested in sending a delegation of 3 or more participants, please contact us for a discount.
 
 *Acceptance is on a first-come, first-served basis, and space is limited. We strongly suggest early registration. *
 
