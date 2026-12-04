@@ -69,7 +69,11 @@ The tuition for the nine-month course is **$950**.
 - **Schools signing up 6+ teachers:** 50% off
 - **Canadian students:** $950 CAD — email the program director for a discount code
 
-You may cancel up to 15 days before the program begins for a full refund. Withdrawals during the session are credited toward your account, minus a $75 cancellation fee. Limited financial aid is available on request — reach out to the program director before registering.
+Limited financial aid is available on request — reach out to the program director before registering.
+
+### Cancellations and refunds
+
+You may cancel your registration up to 15 days prior to the beginning of the program and receive a full refund. To withdraw from the program while in session, please email [deborah@centerforanthroposophy.org](mailto:deborah@centerforanthroposophy.org). Once your request is granted, your payment plan will be cancelled and the remaining tuition balance credited to your account. A $100 cancellation fee will apply.
 
 ### Curriculum & reading
 
