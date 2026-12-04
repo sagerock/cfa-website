@@ -87,7 +87,11 @@ const sessions2028 = [
   ['Sat, May 13', '', 'Personal and Professional Development, with Deborah Dornemann; Speech with Debbie Spitulnik'],
 ];
 
-const cancellation = 'You may cancel your registration up to 15 days prior to the beginning of the program and receive a full refund. To withdraw from the program while in session, please email deborah@centerforanthroposophy.org. Once your request is granted your payment plan will be cancelled and the remaining tuition balance credited to your account. A $100 cancellation fee will apply.';
+const cancellationPoints = [
+  'There is a $100 cancellation fee.',
+  'If you need to cancel because of extenuating circumstances, please email Deborah Dornemann at deborah@centerforanthroposophy.org to make a request.',
+];
+const cancellation = cancellationPoints.join(' ');
 
 const faqs = [
   ['Do I need any prior experience with Anthroposophy or Waldorf education?', 'Not at all. Explorations is designed for beginners and those early in their journey. We welcome anyone with genuine curiosity and a desire to grow.'],
@@ -96,7 +100,7 @@ const faqs = [
   ['What if I miss a session?', 'Explorations requires 80% live attendance to receive your certificate of completion, so you may miss up to 6 of the 30 live sessions. Sessions are recorded so you can revisit material you\'ve covered, but recordings don\'t substitute for live participation. Watching the recordings alone earns a Certificate of Participation.'],
   ['I live outside the US. Can I still participate?', 'Absolutely. We have students from New Zealand, Australia, Europe, South America, and across the globe. Sessions are scheduled to accommodate multiple time zones.'],
   ['Is this a teacher certification program?', "Explorations is Foundation Studies, the prerequisite for Waldorf teacher training rather than a teacher certification in itself. You'll earn a certificate of completion, and graduates go on to a range of Center for Anthroposophy programs including WHiSTEP, Building Bridges, Kairos Institute, and Waldorf Leadership Development."],
-  ['What is your cancellation and refund policy?', cancellation],
+  ['What is your cancellation policy?', cancellation],
 ];
 ---
 
@@ -247,8 +251,8 @@ const faqs = [
         <a class="regcard" href={reg.spanish} lang="es"><strong>Explorations en español</strong><span>La Filosofía de la Libertad, con Eduardo Yi</span></a>
       </div>
       <p class="small">Questions? Email <a href="mailto:deborah@centerforanthroposophy.org">deborah@centerforanthroposophy.org</a></p>
-      <h3>Cancellations and Refunds</h3>
-      <p>{cancellation}</p>
+      <h3>Cancellations</h3>
+      <ul>{cancellationPoints.map((point) => <li>{point}</li>)}</ul>
     </section>
 
     <section class="wrap narrow">
