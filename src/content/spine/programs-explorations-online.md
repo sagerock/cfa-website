@@ -71,9 +71,10 @@ The tuition for the nine-month course is **$950**.
 
 Limited financial aid is available on request — reach out to the program director before registering.
 
-### Cancellations and refunds
+### Cancellations
 
-You may cancel your registration up to 15 days prior to the beginning of the program and receive a full refund. To withdraw from the program while in session, please email [deborah@centerforanthroposophy.org](mailto:deborah@centerforanthroposophy.org). Once your request is granted, your payment plan will be cancelled and the remaining tuition balance credited to your account. A $100 cancellation fee will apply.
+- There is a $100 cancellation fee.
+- If you need to cancel because of extenuating circumstances, please email Deborah Dornemann at [deborah@centerforanthroposophy.org](mailto:deborah@centerforanthroposophy.org) to make a request.
 
 ### Curriculum & reading
 

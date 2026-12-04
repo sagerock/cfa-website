@@ -939,3 +939,11 @@ in place of the spine `.md`. Only her entry changed. This was Sage's own answer,
 Karen's scope is now a full `.astro` page (build-time frontmatter and a client script), the same kind
 of grant she and Elsy already hold for `src/pages/mentor-training.astro`; Sage's answer named the new
 page file. If WLD copy later moves into a data file, narrow her scope to that file.
+
+## 2026-12-04 — Explorations cancellation wording: two points only
+
+Deborah Dornemann (Explorations director) asked that the Explorations pages state only that there is a
+$100 cancellation fee and that anyone who must cancel because of extenuating circumstances emails her to
+make a request. She decides each request herself, so the page no longer describes refunds, credits or
+stopped payments, and the Ask Jax catalog note says the general cancellation policy doesn't apply to
+Explorations. This replaces the 15-day full refund and in-session credit text.
