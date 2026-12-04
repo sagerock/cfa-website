@@ -26,6 +26,7 @@ const courses = [
     who: 'with Dr. Michaela Glöckler',
     when: 'January 24, February 14 and February 21, 2027',
     price: '$350 for all six sessions',
+    note: 'Sessions are recorded and available for 3 weeks.',
   },
   {
     href: '/kairos/emergency-pedagogy-module-2/',
@@ -63,6 +64,7 @@ const courses = [
         <p class="cohort">{course.who}</p>
         <p class="course-details">{course.when}</p>
         <p class="course-format">{course.price}</p>
+        {course.note && <p class="course-details">{course.note}</p>}
         <span class="course-link">Register <span aria-hidden="true">→</span></span>
       </a>
     ))}
